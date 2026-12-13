@@ -1,232 +1,681 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>POCUS Note｜急診超音波報告</title><style>:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC",sans-serif;color:#162d36;background:#f1f5f6;font-size:16px;--teal:#087f79;--line:#dbe5e7}*{box-sizing:border-box}body{margin:0}header{height:82px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 4%;gap:25px}.brand{font-size:25px;text-decoration:none;color:#153b45;letter-spacing:-1px}.brand b{font-weight:400;color:var(--teal)}.mark{display:inline-grid;place-items:center;background:#103c48;color:#81e4d1;width:38px;height:38px;border-radius:11px;margin-right:10px}.headnote{font-size:12px;letter-spacing:1.4px;color:#617981;flex:1}button{font:inherit;cursor:pointer;border:1px solid transparent;background:var(--teal);color:white;border-radius:8px;padding:11px 17px;font-weight:600}button:hover{filter:brightness(.95)}button:disabled{cursor:not-allowed;background:#a8b9bc}.quiet{background:white;color:#3c555e;border-color:var(--line);font-size:14px}main{max-width:1500px;margin:auto;padding:38px 4%}.intro{display:flex;align-items:center;justify-content:space-between;margin-bottom:30px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--teal)}h1{font-size:30px;letter-spacing:-.8px;margin:12px 0}p{line-height:1.7}.intro p{color:#647b82;margin:0}.evidence-link{color:#2b6067;text-decoration:none;font-size:14px}.evidence-link span{display:block;font-size:12px;margin-top:6px;color:#758b91}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:24px}nav button{background:#e3ebed;color:#586e76;text-align:left;padding:17px 20px;border:1px solid transparent}nav button.active{background:#123e49;color:white;box-shadow:0 4px 12px #133d4920}nav button small{display:block;font-weight:400;font-size:12px;margin-top:5px;opacity:.75}.workspace{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr);gap:24px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:20px}h2{font-size:18px;margin:0 0 18px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px}.section-title span{font-size:12px;color:#73858b}.section-title h2{margin-bottom:12px}.hint{font-size:14px;background:#edf6f5;border-left:3px solid #57aaa0;color:#35645f;padding:12px;margin:0 0 20px}.field{margin:16px 0}.field>label,.field-title{display:block;font-size:14px;font-weight:600;margin-bottom:9px}.row{border-bottom:1px solid #edf1f2;padding:16px 0}.row:last-child{border:0}.options{display:flex;gap:7px;flex-wrap:wrap}.choice{display:flex;align-items:center;gap:6px;cursor:pointer;padding:8px 10px;border:1px solid #d8e2e5;border-radius:6px;font-size:14px;color:#4b636b;line-height:1.4}.choice:has(input:checked){background:#e8f5f1;border-color:#348d80;color:#096c60}.choice input{accent-color:var(--teal);margin:0;width:14px;height:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}input[type=text],input[type=datetime-local],input[type=number],select,textarea{font:inherit;width:100%;padding:10px 12px;border:1px solid #d5e0e4;border-radius:6px;color:#233f48;background:#fff}input[type=number]{max-width:210px}select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23556e78' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:28px}input:focus,textarea:focus,button:focus-visible{outline:2px solid #4aa897;outline-offset:2px}.field small{display:block;font-size:12px;color:#73858b;line-height:1.5;margin-top:5px}.report-card{background:white;border:1px solid #c9dadd;border-radius:12px;overflow:hidden;box-shadow:0 10px 35px #163f4910}aside{position:sticky;top:18px}.report-head{display:flex;align-items:center;justify-content:space-between;padding:23px 24px 12px}.report-head h2{margin:7px 0}.badge{font-size:12px;background:#edf3f4;color:#4c6c75;padding:6px 10px;border-radius:20px}#report{border:0;border-radius:0;background:#fbfcfc;resize:vertical;min-height:460px;padding:23px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;line-height:1.75}.report-actions{border-top:1px solid var(--line);padding:18px 24px}.review{font-size:14px;display:flex;gap:8px;align-items:center;margin-bottom:15px}.review input{accent-color:var(--teal)}#copy{width:100%}.report-actions small{font-size:12px;color:#74878d;line-height:1.5;display:block;margin-top:12px}#copyStatus{font-size:14px;color:var(--teal);margin:8px 0}#issues{padding:10px 24px;font-size:13px;line-height:1.6;color:#966229;background:#fff8ec}#issues:empty{display:none}.privacy{padding:20px 5px;font-size:13px;color:#6c8188}.privacy b{color:#42636a}.privacy p{margin:5px 0}.evidence{margin-top:30px;scroll-margin-top:20px}.evidence p,.evidence li{font-size:14px;line-height:1.8;color:#4e6871}.evidence a{color:#087e79}details{padding:16px 0;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:15px}table{width:100%;border-collapse:collapse;font-size:14px;margin:15px 0}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:12px;line-height:1.6}th{background:#edf4f5}footer{text-align:center;font-size:12px;color:#829398;padding:20px}dialog{border:1px solid var(--line);border-radius:12px;max-width:450px;padding:28px}dialog::backdrop{background:#16313b88}.subheading{font-size:15px;background:#f2f6f7;margin:20px -8px 0;padding:12px;color:#214f5a}@media(max-width:1000px){main{padding:25px 3%}.workspace{grid-template-columns:1fr 1fr;gap:15px}.card{padding:18px}.headnote{display:none}header{justify-content:space-between}h1{font-size:25px}}@media(max-width:760px){.workspace{display:block}aside{position:static}.intro{display:block}.evidence-link{display:block;margin-top:16px}nav{grid-template-columns:1fr 1fr}nav button{padding:14px}.grid{grid-template-columns:1fr}.report-card{margin-top:20px}#report{min-height:360px}header{padding:0 4%;height:70px}.brand{font-size:22px}.quiet{font-size:12px}.evidence{overflow-x:auto}h1{font-size:23px}}
-</style></head><body><header><a class="brand" href="./"><span class="mark">◉</span> POCUS <b>Note</b></a><span class="headnote">EMERGENCY ULTRASOUND · 急診超音波</span><button id="newPatient" class="quiet">清空／下一位病人</button></header><main><div class="intro"><div><span class="eyebrow">BEDSIDE FINDINGS. CLEAR DOCUMENTATION.</span><h1>把實際所見，寫進急診病歷。</h1><p>選擇實際檢查範圍，產生有限 POCUS 英文紀錄；未選項目不預設正常。</p></div><a href="#evidence" class="evidence-link">指引與健保查核 <span>2026.12.08</span></a></div><nav id="tabs" aria-label="檢查情境"></nav><div class="workspace"><section><form id="form" autocomplete="off"><div class="card"><div class="section-title"><h2>檢查資訊</h2><span>僅勾選已完成的事項</span></div><div id="common"></div></div><div class="card"><div class="section-title"><h2 id="moduleTitle"></h2><span id="count"></span></div><p id="moduleHint" class="hint"></p><div id="traumaShortcuts" hidden><button type="button" id="traumaNormal">Normal</button><p class="hint">套用下列完整正常 FAST / eFAST 所見，含劍突下心臟視窗。會覆寫本頁所見、影像品質、技術限制及補充判讀；僅於實際完成並確認符合時使用。</p></div><div id="findings"></div></div><div class="card"><h2>判讀與紀錄完成</h2><div id="finish"></div></div></form></section><aside><div class="report-card"><div class="report-head"><div><span class="eyebrow">LIVE REPORT</span><h2>英文報告預覽</h2></div><span class="badge" id="status">草稿</span></div><div id="issues" role="status"></div><textarea id="report" readonly aria-label="英文報告" spellcheck="false"></textarea><div class="report-actions"><label class="review"><input type="checkbox" id="review">我已核對所見、判讀及即將貼入的病人／檢查事件</label><button id="copy">複製英文報告</button><p id="copyStatus" role="status"></p><small>複製後貼入院內病歷並簽署。其他檢查資訊於院內其他頁面記錄；此頁不會讀取或確認其內容。</small></div></div><div class="privacy"><b>資料只在本頁運算</b><p>無病歷上傳、無自動儲存。重新整理即清空；共用電腦使用後請按「下一位病人」。</p></div></aside></div><section id="evidence" class="card evidence"><span class="eyebrow">EVIDENCE & DOCUMENTATION</span><h2>適用範圍與查核紀錄</h2><div id="sources"></div></section><footer>POCUS Note · v1.3 · 臨床紀錄輔助工具 · 由執行醫師核對及簽署</footer></main><dialog id="resetDialog"><h2>開始下一位病人？</h2><p>將清除所有情境的所見、影像品質、補充判讀及報告。</p><button id="cancelReset" class="quiet">取消</button> <button id="confirmReset">清空所有資料</button></dialog><script>'use strict';
-const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const opt=(zh,en)=>({zh,en});
-const na=opt('未檢查','Not assessed.'), ind=opt('影像不足／無法判定','Indeterminate due to inadequate visualization.');
-const yn=[na,opt('未見','Not visualized.'),opt('可見','Present.'),ind];
-const row=(id,label,en,opts=yn)=>({id,label,en,opts});
-const num=(id,label,en,unit)=>({id,label,en,unit,type:'number'});
-const txt=(id,label,en)=>({id,label,en,type:'text'});
-const heading=label=>({heading:label});
-const free=(id,label,en)=>row(id,label,en,[na,opt('視窗充分可見，未見積液','No free fluid visualized in the assessed window.'),opt('可見積液','Free fluid is present.'),ind]);
-const mods={
-abd:{name:'內科腹痛',sub:'Abdominal POCUS',title:'LIMITED ABDOMINAL POINT-OF-CARE ULTRASOUND',hint:'依臨床問題選擇範圍。未檢查不等於正常；局部 POCUS 不會自動轉成完整腹部超音波。',indications:[opt('腹痛','Abdominal pain'),opt('右上腹痛','Right upper quadrant pain'),opt('側腹痛','Flank pain'),opt('疑似腸阻塞','Concern for bowel obstruction'),opt('疑似腹主動脈瘤','Concern for abdominal aortic aneurysm')],fields:[
-heading('肝膽 Biliary'),row('gbview','膽囊掃描範圍','Gallbladder views',[na,opt('長軸＋短軸，含頸部','Long- and short-axis views, including the gallbladder neck, obtained.'),opt('僅部分可見','Only partially visualized.'),ind]),row('stones','膽結石','Gallstones',[na,opt('未見','No gallstones visualized.'),opt('可移動＋後方聲影','Mobile echogenic calculi with posterior acoustic shadowing are present.'),opt('疑似嵌頓結石','A nonmobile echogenic focus with posterior shadowing is seen at the gallbladder neck.'),ind]),row('sludge','膽泥','Biliary sludge'),row('wall','膽囊壁','Gallbladder wall',[na,opt('未見增厚','No wall thickening visualized.'),opt('增厚','Wall thickening is present; this finding is nonspecific.'),ind]),num('wallmm','膽囊前壁厚度（mm）','Anterior gallbladder wall thickness','mm'),row('murphy','超音波 Murphy sign','Sonographic Murphy sign',[na,opt('陰性','Negative.'),opt('陽性','Positive.'),opt('無法評估','Not reliably assessable.')]),row('pcf','膽囊周圍液體','Pericholecystic fluid'),row('cbd','總膽管','Common bile duct',[na,opt('未見擴張','No dilatation visualized in the assessed segment.'),opt('擴張','Dilatation is present.'),ind]),num('cbdmm','總膽管內徑（mm）','Common bile duct inner diameter','mm'),
-heading('泌尿 Renal'),...['Right','Left'].flatMap((side,i)=>[row('renalview'+i,(i?'左':'右')+'腎掃描範圍',side+' kidney views',[na,opt('長軸＋短軸','Long- and short-axis views obtained.'),opt('僅部分可見','Partially visualized.'),ind]),row('hydro'+i,(i?'左':'右')+'腎水腫',side+' hydronephrosis',[na,opt('未見','No hydronephrosis visualized.'),opt('輕度','Mild hydronephrosis.'),opt('中度','Moderate hydronephrosis.'),opt('重度','Severe hydronephrosis.'),ind])]),row('bladder','膀胱','Urinary bladder',[na,opt('可見充盈','Fluid-filled bladder visualized.'),opt('膨脹','Distended bladder.'),opt('塌陷／充盈不足','Decompressed or underfilled bladder, limiting evaluation.'),ind]),
-heading('主動脈 Aorta'),row('aortaview','主動脈掃描範圍','Abdominal aortic views',[na,opt('近、中、遠端至分叉，雙平面','Proximal, mid and distal aorta through the bifurcation visualized in transverse and longitudinal planes.'),opt('僅部分可見','Aorta only partially visualized; unvisualized segments are not assessed.'),ind]),num('aortacm','最大外壁到外壁 AP 徑（cm）','Maximum aortic anteroposterior diameter, outer wall to outer wall','cm'),
-heading('腸道及闌尾 Bowel & appendix'),row('bowel','小腸所見','Small bowel',[na,opt('已掃描區未見擴張','No dilated small-bowel loops in the examined regions.'),opt('擴張且蠕動異常','Dilated small-bowel loops with abnormal peristalsis; findings raise concern for bowel obstruction.'),ind]),num('bowelcm','最大腸徑（cm）','Maximum measured bowel diameter','cm'),row('appendix','闌尾','Appendix',[na,opt('全長可見且可壓縮','Entire appendix visualized, blind-ending and compressible, without sonographic inflammatory changes.'),opt('可見不可壓縮盲端管狀構造','Noncompressible blind-ending tubular structure arising from the cecum visualized; appendicitis is suspected.'),opt('未完整顯示','Appendix not completely visualized; appendicitis cannot be excluded.'),ind]),num('appmm','闌尾最大外徑（mm）','Appendiceal maximum outer diameter','mm'),heading('游離液體 Free fluid'),free('ruq','右上腹','Right upper quadrant'),free('luq','左上腹','Left upper quadrant'),free('pelvis','骨盆腔（縱／橫切）','Pelvis, longitudinal/transverse views')],limit:'This is a focused, goal-directed examination, not a comprehensive abdominal ultrasound. Negative or limited findings do not exclude other causes of abdominal pain. Absence of hydronephrosis does not exclude ureterolithiasis or early obstruction. Ultrasound does not exclude aortic rupture or dissection. Further imaging should be guided by clinical concern.'},
-trauma:{name:'創傷',sub:'FAST / eFAST',title:'TRAUMA POINT-OF-CARE ULTRASOUND (FAST / eFAST)',hint:'各視窗分別記錄。缺少視窗或影像不良時，不產生完整陰性 FAST。肺滑動消失本身不能確診氣胸。',indications:[opt('鈍傷','Blunt trauma'),opt('穿刺傷','Penetrating trauma'),opt('創傷合併低血壓','Trauma with hypotension'),opt('創傷追蹤檢查','Repeat trauma ultrasound')],fields:[free('ruq','右上腹：肝腎間隙／肝尖／膈下','RUQ hepatorenal, caudal liver and subphrenic views'),free('luq','左上腹：脾腎間隙／脾周／膈下','LUQ splenorenal, perisplenic and subphrenic views'),free('pelvis','骨盆：恥骨上縱切及橫切','Suprapubic longitudinal and transverse views'),row('cardiacview','心臟視窗','Cardiac window',[na,opt('劍突下','Subxiphoid view obtained.'),opt('胸骨旁','Parasternal view obtained.'),opt('兩者','Subxiphoid and parasternal views obtained.'),ind]),row('peri','心包積液','Pericardial fluid',[na,opt('未見','No pericardial effusion visualized.'),opt('可見','Pericardial effusion visualized; correlate urgently with hemodynamics.'),ind]),...['Right','Left'].flatMap((side,i)=>[row('pleural'+i,(i?'左':'右')+'側胸膜腔液體（膈上）',side+' supradiaphragmatic pleural fluid',[na,opt('未見','No pleural fluid visualized.'),opt('可見','Pleural fluid is present; in the trauma context, hemothorax is a consideration.'),ind]),row('sliding'+i,(i?'左':'右')+'前胸肺滑動',side+' anterior chest lung sliding',[na,opt('可見','Lung sliding is present at the examined sites.'),opt('消失','Lung sliding is absent; this finding alone is not diagnostic of pneumothorax.'),ind]),row('point'+i,(i?'左':'右')+'側 lung point',side+' lung point',[na,opt('未見','Not visualized; absence does not exclude pneumothorax.'),opt('可見','Lung point is visualized, supporting pneumothorax in the appropriate context.'),ind])])],limit:'A negative or incomplete FAST/eFAST does not exclude intra-abdominal, retroperitoneal, hollow-viscus or thoracic injury. Findings apply only to the examined sites. Repeat examination and/or CT should be based on the mechanism, hemodynamics and clinical assessment.'},
-ob:{name:'陰道出血',sub:'Pelvic / obstetric POCUS',title:'LIMITED PELVIC / OBSTETRIC POINT-OF-CARE ULTRASOUND',hint:'僅使用經腹部掃描，涵蓋早孕、未懷孕及中晚期懷孕。此工具不會以單次 POCUS 自動診斷流產、排除子宮外孕或胎盤早期剝離。',indications:[opt('早孕出血','Vaginal bleeding in early pregnancy'),opt('非孕期出血','Nonpregnant vaginal bleeding'),opt('懷孕狀態不明','Vaginal bleeding with pregnancy status unknown'),opt('中晚期孕期出血','Vaginal bleeding in the second or third trimester')],fields:[row('preg','懷孕情境','Pregnancy status',[na,opt('早期懷孕／驗孕陽性','Positive pregnancy test / early pregnancy.'),opt('驗孕陰性','Pregnancy test negative.'),opt('未知','Pregnancy status unknown.'),opt('中晚期懷孕','Second- or third-trimester pregnancy.')]),row('uterus','子宮掃描範圍','Uterine views',[na,opt('縱切及橫切','Longitudinal and transverse uterine views obtained.'),opt('部分可見','Partially visualized.'),ind]),row('iup','宮內妊娠結構','Intrauterine pregnancy assessment',[na,opt('未見明確宮內孕','No definite intrauterine pregnancy visualized on this limited examination.'),opt('僅囊狀結構','An intrauterine sac-like fluid collection is seen without a yolk sac or embryo; a definite IUP is not established.'),opt('宮內孕囊內有卵黃囊','An intrauterine gestational sac containing a yolk sac is visualized.'),opt('宮內孕囊內有胚胎','An intrauterine gestational sac containing an embryo is visualized.'),opt('可見宮內胎兒（中晚期）','An intrauterine fetus is visualized.'),ind]),row('heartloc','心臟活動評估位置','Location of cardiac activity assessment',[na,opt('宮內胚胎／胎兒','Intrauterine embryo/fetus.'),opt('子宮外胚胎','Extrauterine embryo.'),opt('位置不確定','Location not established.')]),row('heart','胚胎／胎兒心臟活動','Embryonic / fetal cardiac activity',[na,opt('可見','Cardiac activity is visualized.'),opt('未見','Cardiac activity is not visualized; this finding alone does not establish pregnancy loss.'),ind]),num('fhr','M-mode 心率（bpm）','Heart rate measured using M-mode','bpm'),num('crl','CRL（mm）','Crown-rump length','mm'),num('msd','MSD（mm）','Mean gestational sac diameter','mm'),...['Right','Left'].map((side,i)=>row('adnexa'+i,(i?'左':'右')+'附件',side+' adnexa',[na,opt('已顯示，未見腫塊','Visualized without an adnexal mass on this limited study.'),opt('可見腫塊','Adnexal mass visualized; further assessment is required.'),opt('未顯示','Not visualized.'),ind])),row('extra','子宮外孕囊結構','Extrauterine gestational structures',[na,opt('未見','No extrauterine gestational sac containing a yolk sac or embryo is visualized; ectopic pregnancy is not excluded.'),opt('子宮外孕囊內有卵黃囊／胚胎','An extrauterine gestational sac containing a yolk sac or embryo is visualized, consistent with ectopic pregnancy.'),ind]),free('pelvis','骨盆游離液體','Pelvic free fluid'),free('ruq','右上腹游離液體','Right upper quadrant free fluid'),row('endo','子宮腔所見（非孕期／產後）','Endometrial cavity',[na,opt('不均質內容物','Heterogeneous intracavitary material; blood products and retained tissue cannot be differentiated by this finding alone.'),opt('局部病灶','Focal intracavitary lesion visualized; formal gynecologic assessment is indicated.'),opt('未見明顯腔內病灶','No gross intracavitary lesion visualized on this limited study.'),ind]),num('endomm','內膜厚度（mm）','Endometrial thickness','mm'),row('placenta','胎盤與子宮頸內口（中晚期）','Placental relationship to the internal cervical os',[na,opt('未能判定','Relationship to the internal os is not adequately assessed.'),opt('疑似低位／覆蓋內口','Placenta appears low-lying or overlies the internal os; formal obstetric ultrasound is required.'),ind])],limit:'This limited examination is not a complete obstetric or gynecologic ultrasound. A sac-like collection alone does not establish an IUP. Absence of a definite IUP does not diagnose ectopic pregnancy. An IUP does not exclude heterotopic pregnancy when clinically suspected. Pregnancy loss must not be diagnosed from absent cardiac activity alone. Preserved ovarian blood flow, if assessed, does not exclude torsion. POCUS does not exclude placental abruption or reliably exclude placenta previa; later-pregnancy bleeding requires obstetric evaluation.'},
-para:{name:'腹水引流',sub:'Paracentesis guidance',title:'ULTRASOUND ASSESSMENT FOR PARACENTESIS',hint:'分開記錄腹水評估、靜態定位、即時導引及實際穿刺。沒有適當液體或安全路徑時，不應據此進行穿刺。',indications:[opt('診斷性腹水穿刺評估','Assessment for diagnostic paracentesis'),opt('治療性腹水引流評估','Assessment for therapeutic paracentesis'),opt('疑似腹水','Suspected ascites')],fields:[row('ascites','腹水','Intraperitoneal fluid',[na,opt('未見','No ascites visualized in the examined regions.'),opt('少量','Small-volume ascites visualized.'),opt('中量','Moderate-volume ascites visualized.'),opt('大量','Large-volume ascites visualized.'),ind]),row('site','預定穿刺區','Proposed access site',[na,opt('左下腹','Left lower quadrant.'),opt('右下腹','Right lower quadrant.'),opt('其他（補充）','Other site, as detailed below.')]),row('position','病人姿勢','Patient position',[na,opt('仰臥','Supine.'),opt('左側臥','Left lateral decubitus.'),opt('右側臥','Right lateral decubitus.'),opt('半坐臥','Semi-recumbent.')]),num('wallcm','腹壁厚度（cm）','Abdominal wall thickness at selected site','cm'),num('depthcm','皮膚至腹水近端（cm）','Skin-to-near-fluid depth','cm'),num('pocketcm','最大液體口袋深度（cm）','Fluid pocket depth','cm'),row('safe','是否具適當液體與可用路徑','Access window',[na,opt('可用','An accessible fluid pocket and suitable access window are identified.'),opt('無適當液體／安全路徑','No suitable fluid pocket or safe access window is identified.'),ind]),row('planes','多平面評估及避開器官','Multiplanar assessment',[na,opt('已確認','The proposed trajectory was assessed in multiple planes; bowel and solid organs were avoided.'),opt('無法確認','Clearance from bowel or solid organs could not be confirmed.')]),row('doppler','腹壁血管彩色都卜勒評估','Color Doppler assessment',[na,opt('已評估，路徑未見血管','Color Doppler assessment shows no abdominal wall vessel along the proposed trajectory.'),opt('路徑可見血管','An abdominal wall vessel is identified along the proposed trajectory; an alternative site is required.'),ind]),row('method','實際使用超音波的方式','Ultrasound technique',[na,opt('僅評估，未定位／穿刺','Ultrasound assessment only.'),opt('即刻靜態定位','Site marked immediately before the procedure. No real-time needle visualization was used.'),opt('即時針尖導引','Real-time ultrasound guidance with needle-tip visualization during access was used.')]),row('maintained','靜態定位後至穿刺前體位','Position after site marking',[na,opt('已確認未改變','Patient position was maintained between site marking and access.'),opt('改變後已重新掃描','Patient position changed; the site was reassessed by ultrasound before access.'),opt('改變後未重新掃描','Patient position changed without repeat ultrasound assessment before access.'),opt('未確認','Maintenance of patient position was not confirmed.')]),row('performed','穿刺實際狀態','Procedure status',[na,opt('未進行','Paracentesis was not performed.'),opt('完成抽吸／引流','Paracentesis was performed.'),opt('嘗試但未抽得液體','Paracentesis was attempted without successful fluid aspiration.'),opt('中止','The procedure was aborted.')]),row('consent','同意紀錄','Consent',[na,opt('已取得','Informed consent was obtained.'),opt('緊急例外（另述）','Emergency consent exception documented separately.')]),row('sterile','無菌技術','Aseptic precautions',[na,opt('皮膚消毒＋無菌操作','Skin antisepsis and sterile technique were used.'),opt('含無菌探頭套與凝膠','Skin antisepsis, sterile technique, sterile probe cover and sterile gel were used.')]),txt('deviation','未完成建議步驟／中止原因（英文，據實記錄）','Procedural deviation or reason for abortion'),num('volume','引流量（mL）','Volume removed','mL'),row('appearance','液體外觀','Fluid appearance',[na,opt('清澈淡黃','Clear, straw-colored.'),opt('混濁','Cloudy.'),opt('血性','Bloody.'),opt('乳糜狀','Milky.')]),row('samples','檢體送驗','Specimens',[na,opt('已送驗（項目補充）','Fluid sent for laboratory analysis; tests documented separately.'),opt('未送驗','No specimen sent.')]),row('complication','立即併發症','Immediate complications',[na,opt('已評估，未見','No immediate complication observed.'),opt('有（補充描述）','An immediate complication occurred, as detailed below.')])],limit:'This focused examination assesses fluid and procedural access, not the etiology of ascites. Ultrasound assessment or site marking alone is not real-time needle guidance. A separate procedural record and post-procedure clinical assessment are required when paracentesis is performed.'}
-};
-let active='abd', state={common:{},modules:{abd:{},trauma:{},ob:{},para:{}}};
-const values=()=>state.modules[active];
-function choiceField(id,label,opts,scope='module'){const v=scope==='common'?state.common:values();return `<div class="row"><div class="field-title">${label}</div><div class="options">${opts.map((o,i)=>`<label class="choice"><input type="radio" name="${id}" data-scope="${scope}" value="${i}" ${v[id]!==undefined&&String(v[id])===String(i)?'checked':''}>${o.zh}</label>`).join('')}</div></div>`;}
-function inputField(id,label,type='text',scope='module',hint=''){const v=scope==='common'?state.common:values();return `<div class="field"><label for="${id}">${label}</label><input id="${id}" name="${id}" data-scope="${scope}" type="${type}" ${type==='number'?'min="0" step="any"':''} value="${esc(v[id]??'')}">${hint?`<small>${hint}</small>`:''}</div>`;}
-const commonOptions={quality:[opt('請選擇',''),opt('足以回答本次問題','Adequate for the focused clinical question.'),opt('受限但部分可判讀','Technically limited; only the documented structures are interpretable.'),opt('無診斷價值','Nondiagnostic study.')],limitReason:[opt('未另記限制',''),opt('腸氣','Limited by bowel gas.'),opt('體型','Limited by body habitus.'),opt('疼痛／無法配合','Limited by pain or inability to cooperate.'),opt('膀胱充盈不足','Limited by inadequate bladder filling.'),opt('其他（於醫師補充判讀說明）','Other technical limitations, as described in the physician interpretation.') ]};
-function render(){
-$('tabs').innerHTML=Object.entries(mods).map(([id,m])=>`<button type="button" data-tab="${id}" class="${active===id?'active':''}" aria-pressed="${active===id}">${m.name}<small>${m.sub}</small></button>`).join('');
-$('traumaShortcuts').hidden=active!=='trauma';
-const m=mods[active];$('moduleTitle').textContent=m.name+'｜實際所見';$('moduleHint').textContent=m.hint;
-$('common').innerHTML=choiceField('quality','影像品質',commonOptions.quality)+choiceField('limitReason','主要技術限制',commonOptions.limitReason);
-let groupOpen=false;let html='';for(const f of m.fields){if(f.heading){if(groupOpen)html+='</details>';html+=`<details class="exam-group"><summary>${f.heading}</summary>`;groupOpen=true;}else html+=f.type?inputField(f.id,f.label,f.type):choiceField(f.id,f.label,f.opts);}if(groupOpen)html+='</details>';$('findings').innerHTML=html;
-$('finish').innerHTML=inputField('impression','醫師補充判讀（英文；可補充其他限制）');
-$('review').checked=false;update();
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a6662">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>POCUS Note | Emergency ultrasound</title>
+<style>:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#182e40;background:#f2f6f8;--teal:#076963;--ink:#172e41;--muted:#53697c;--line:#dce5eb;--mint:#e8f7f3;--red:#9e4127;--pad:clamp(15px,1.65vw,24px);font-size:14px;line-height:1.42}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,input,textarea{font:inherit;color:inherit}button,.local,.tools,.identity,.actions,h2,.btnset,.picks,.row,.bar,.tab,.review,.detail,.top,.reportHead,.formHead,footer,.pair,.presetRow{display:flex;align-items:center}
+i{display:inline-flex;flex:none}svg{width:18px;height:18px;flex:none}
+button{justify-content:center;gap:7px;border:1px solid transparent;padding:7px 12px;border-radius:8px;background:white;font-weight:560;line-height:1.25;cursor:pointer;transition:background .12s,border-color .12s,color .12s}
+button:disabled,input:disabled{cursor:default}button:disabled{opacity:.45}
+button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible,#paper:focus-visible{outline:3px solid #48a6ec;outline-offset:2px}
+button:hover:enabled,summary:hover{background:#eff6f7;color:var(--teal)}.border{border-color:#c7d4dd}.plain{font-size:13px;color:var(--muted);padding:7px 9px;background:transparent}
+.frame{width:min(1416px,95%);margin:0 auto}header{background:white;border-bottom:1px solid var(--line)}.top,.formHead,.reportHead,footer,.bar{justify-content:space-between;gap:10px}
+.top{height:67px}.identity{gap:10px}.identity svg{width:36px;height:36px}h1{font-size:22px;letter-spacing:-.85px;font-weight:720}.version{font-size:11px;font-weight:650;color:var(--teal);background:var(--mint);border-radius:5px;padding:2px 6px}
+.tools{gap:5px}.top .tools{gap:14px}.local{gap:6px;color:var(--muted);font-size:13px}.local svg{width:15px}.tools .border{height:37px}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:20px 0 16px;gap:9px}
+.tab{min-width:0;position:relative;justify-content:flex-start;gap:10px;text-align:left;padding:14px clamp(8px,1.1vw,16px);border:1px solid #dae3e9;border-radius:11px;background:#fff;font-weight:630;min-height:72px;letter-spacing:-.1px}
+.tab svg{height:30px;width:30px;color:#567789}.tab small{font-size:12px;font-weight:450;color:#61768a;display:block;margin-top:4px}
+.tab[aria-pressed=true]{color:#fff;background:#076763;border-color:#076763;box-shadow:0 3px 6px #09333714}.tab[aria-pressed=true] small{color:#ceefe9}.tab[aria-pressed=true] svg{color:#99edd7}
+.tab.has:after{position:absolute;content:"";right:7px;top:7px;background:#119785;width:6px;height:6px;border-radius:50%}.tab.has[aria-pressed=true]:after{background:#acf8d7}
+.workspace{display:grid;grid-template-columns:minmax(0,1.43fr) minmax(380px,1fr);gap:18px;align-items:start}
+.panel,dialog{background:white;border-radius:15px;border:1px solid #d9e3e9;box-shadow:0 2px 4px #12355005,0 6px 18px #12355003}
+.formHead,.reportHead{padding:13px var(--pad);min-height:60px;border-bottom:1px solid var(--line)}h2{gap:9px;font-weight:670;font-size:19px;letter-spacing:-.45px}h2 i{color:var(--teal)}h2 svg{width:21px;height:21px}
+.chunk{padding:12px var(--pad);border-bottom:1px solid var(--line)}.quality{background:#f9fbfc}.quality .row{min-height:36px}.row{min-height:48px;justify-content:space-between;gap:10px}.row+.row,.pair+.pair{border-top:1px solid #edf1f4}.label{font-size:14px;font-weight:560;min-width:102px}.btnset,.picks,.presetRow,.actions{gap:6px;flex-wrap:wrap}.btnset{justify-content:flex-end}.btnset button,.picks button{font-size:13px;font-weight:510;min-height:34px;padding:7px 12px;border-color:#d8e2e9;color:#3b5264}
+.btnset button:hover:enabled,.picks button:hover:enabled{border-color:#82bab2}
+button[aria-pressed=true].choice{background:#e1f5ef;color:#045951;border-color:#65ad9e;box-shadow:inset 0 0 0 .5px #65ad9e;font-weight:650}
+button[aria-pressed=true].abn{background:#fff0e8;color:#97391c;border-color:#dc865e;box-shadow:inset 0 0 0 .5px #dc865e}
+button[aria-pressed=true].unc{background:#fff6dd;color:#805400;border-color:#d6a13b;box-shadow:inset 0 0 0 .5px #d6a13b}
+.choice[aria-pressed=true]:before{content:"✓";font-size:12px}
+.presetRow{gap:8px}.preset{background:#edfaf6;color:#076660;border:1px solid #abdbd0;font-size:13px;min-height:36px}
+.preset:hover:enabled{border-color:var(--teal);background:#d8f3ea}.small,.hint{font-size:12px;color:var(--muted);line-height:1.45}.hint{margin:6px 0 0}.small{margin:3px 0 6px}
+.bar{margin:3px 0 10px}h3{font-size:14px;font-weight:660}.kicker{color:#53697c;font-size:11px;letter-spacing:1.25px;text-transform:uppercase;font-weight:710}.flow .bar:not(:first-child){margin-top:16px}
+.pair{gap:8px;min-height:48px;display:grid;grid-template-columns:minmax(108px,1fr) repeat(2,minmax(0,1.6fr))}.pair .btnset{justify-content:center;gap:4px}.pair .btnset button{padding:7px 9px}.pair.head{font-size:12px;font-weight:630;text-align:center;color:var(--muted);min-height:28px}
+.row.wrap{align-items:flex-start;flex-direction:column;gap:7px;padding:8px 0}.row.wrap .btnset{justify-content:flex-start}
+details{padding:0 var(--pad);border-bottom:1px solid var(--line)}details:last-child{border-bottom:0}details[open]{padding-bottom:12px}details[open]>summary:before{transform:rotate(90deg)}
+summary{display:flex;cursor:pointer;padding:13px 0;align-items:center;gap:9px;color:#315363;font-size:13px;font-weight:580;list-style:none}summary::-webkit-details-marker{display:none}summary:before{content:"";height:6px;width:6px;border:solid currentColor;border-width:1.7px 1.7px 0 0;transform:rotate(45deg);margin-right:3px;flex:none}summary:before{rotate:0deg;transform:rotate(45deg)}details[open]>summary:before{transform:rotate(135deg)}summary:hover{background:none}summary small{margin-left:auto;font-weight:460;font-size:12px;color:var(--muted)}summary .tag{color:#086860;font-weight:670}
+input[type=text],textarea{border:1px solid #cbd9e1;background:#fcfdfe;padding:9px 11px;outline-offset:0;border-radius:7px;width:100%;font-size:14px}
+textarea{min-height:78px;resize:vertical}.measure{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--muted)}.measure input[type=text]{width:112px;text-align:right;color:var(--ink);padding:6px 10px}.measure span{min-width:30px}
+.preview{position:sticky;top:12px;overflow:hidden;display:flex;flex-direction:column;max-height:calc(100vh - 24px)}
+.switch{display:flex;gap:1px;padding:3px;border-radius:9px;background:#eff3f6}.switch button{font-size:12px;padding:6px 11px;background:transparent;color:var(--muted);font-weight:550;border-radius:6px}.switch button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #142b4220;color:#203547}
+#paper{margin:0;padding:21px var(--pad);overflow:auto;min-height:170px;flex:1 1 auto;line-height:1.57;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:max(240px,calc(100vh - 430px));color:#243b4c}
+#paper .heading{font-size:14px;font-weight:700;letter-spacing:.2px;color:#183448}#paper .rubric{font-size:11px;letter-spacing:1.35px;color:var(--teal);font-weight:730}#paper .ghost{color:#6b8090;font-weight:400}#paper .draft{font-weight:640;font-size:11px;color:#8d4d16;letter-spacing:1px}
+#paper.empty{min-height:264px}.ghostline{display:block;margin:10px 0;height:6px;border-radius:3px;background:#eff3f6;width:83%}.ghostline.short{width:56%}#control{padding:13px var(--pad) 18px;border-top:1px solid var(--line);background:#fbfcfd}
+#status{display:flex;gap:8px;font-size:12px;color:#546b7b;align-items:flex-start;white-space:pre-line;max-height:130px;overflow:auto}#status:before{content:"";background:#8196a5;height:7px;width:7px;flex:none;border-radius:50%;margin-top:5px}
+#status.good{color:var(--teal)}#status.good:before{background:#0b9887}#status.warn{color:var(--red)}#status.warn:before{background:#d56839}
+.review{gap:9px;font-size:13px;margin:14px 0;cursor:pointer}.review input{width:17px;height:17px;accent-color:var(--teal);margin:0;flex:none}
+#copy,#reset{background:var(--teal);color:white}#copy{position:relative;width:100%;padding:12px;font-size:15px;gap:9px;font-weight:640}#copy:disabled{opacity:1;background:#dce7eb;color:#546b7b}#copy:hover:enabled,#reset:hover{background:#06534e}kbd{font:500 11px inherit;font-family:inherit;font-size:11px;position:absolute;right:14px;border:1px solid currentColor;padding:2px 5px;opacity:.72;border-radius:5px}
+footer{padding:14px 3px 24px;font-size:12px;color:#5c7080}footer button{font-size:12px;flex:none;background:transparent;color:var(--teal);padding:5px}
+dialog{width:min(94vw,600px);max-height:85vh;padding:0;color:var(--ink)}dialog::backdrop{background:#0b223463;backdrop-filter:blur(2px)}dialog .formHead{position:sticky;top:0;background:white}.helpBody,#confirm{padding:20px 24px}.helpBody h3{font-size:16px;margin-top:18px}.helpBody p,#confirm p{margin:8px 0 12px;color:#40596a}li{margin-bottom:7px}a{color:var(--teal)}#confirm{max-width:400px}.actions{margin-top:18px;justify-content:flex-end}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;background:#193448;color:white;border-radius:10px;padding:12px 18px;box-shadow:0 4px 15px #172d4440;z-index:9}
+@media(max-width:1180px){.frame{width:96%}.tab{font-size:13px;gap:7px}.tab svg{width:25px}.tab small{font-size:11px}.workspace{gap:12px}.btnset button,.pair .btnset button{padding:7px 8px}.pair .btnset button{font-size:12px}.pair{grid-template-columns:minmax(96px,1fr) repeat(2,minmax(0,1.85fr))}.btnset{gap:4px}.choice[aria-pressed=true]:before{display:none}}
+@media(max-width:1020px){nav{grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.tab{min-height:46px;padding:8px 12px;gap:10px}.tab small{display:none}.workspace{grid-template-columns:minmax(0,1.25fr) minmax(345px,1fr)}.row{padding:6px 0}.pair .btnset{padding:5px 0}.top{height:56px}.label{font-size:13px}.pair .btnset button{padding:7px 6px}.pair{grid-template-columns:104px 1fr 1fr}}
+@media(max-width:850px){.frame{width:min(96%,720px)}.workspace{display:block}.preview{position:static;margin-top:13px;max-height:none}#paper{max-height:none;min-height:155px}#paper.empty{min-height:185px}.local{display:none}.top .tools{gap:4px}h1{font-size:19px}.identity svg{height:30px;width:30px}.identity{gap:7px}.formHead,.reportHead{min-height:52px;padding:9px var(--pad)}}
+@media(max-width:580px){.frame{width:calc(100% - 20px)}.tab{font-size:12px;flex-direction:column;gap:5px;padding:9px 2px;min-height:63px;text-align:center}.tab svg{height:23px;width:23px}.tab.has:after{top:5px;right:6px}.version,.tools .plain i,.ghostline{display:none}h2{font-size:17px}.top .tools button{padding:7px;font-size:12px}.tools .border{height:33px}.top .tools{gap:2px}.plain{font-size:12px;padding:7px}.tools{gap:1px}.row{align-items:flex-start;flex-direction:column;gap:6px;padding:9px 0}.row .btnset{justify-content:flex-start}.btnset button{font-size:12px;padding:7px 9px}.pair{grid-template-columns:1fr 1fr;gap:2px;padding:5px 0}.pair:not(.head) .label{grid-column:1/-1}.pair.head>span:first-child{display:none}.pair .btnset{gap:3px}.pair .btnset button{font-size:11px;padding:6px 5px}.quality{padding:4px var(--pad)}.presetRow{gap:6px}.preset{padding:8px;font-size:12px}.preset svg{width:14px}.label{font-weight:610}.switch button{padding:5px 8px}.review{font-size:12px}.chunk{padding-block:8px}footer{align-items:flex-start}footer button{max-width:92px;padding:0}input[type=text],textarea{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none}}
+@media(min-width:1021px) and (max-height:820px){
+.top{height:56px}.identity svg{width:32px;height:32px}nav{margin:12px 0}.tab{padding-block:10px;min-height:60px}
+.formHead,.reportHead{min-height:50px;padding-block:9px}.row,.pair{min-height:43px}.chunk{padding-block:9px}summary{padding-block:11px}
+#paper{padding-block:16px;max-height:calc(100vh - 390px)}#control{padding-block:11px 13px}.review{margin:11px 0}
 }
-// Non-imaging fields must never satisfy the actual-observation requirement.
-const scopeFields=new Set(['gbview','renalview0','renalview1','aortaview','cardiacview','uterus']);
-const nonImaging=new Set(['preg','heartloc','site','position','planes','doppler','method','maintained','performed','consent','sterile','deviation','volume','appearance','samples','complication']);
-function buildReport(mode,c,v){
-const m=mods[mode], warnings=[], notices=[], findings=[], imp=[];let assessed=0;
-const n=id=>Number(v[id]||0), has=id=>n(id)>0;
-const field=id=>m.fields.find(f=>f.id===id);
-const chosen=id=>field(id)?.opts?.[n(id)];
-const unknown=id=>chosen(id)===ind;
-const filled=id=>v[id]!==undefined&&String(v[id]).trim()!=='';
-const bodyValue=id=>filled(id)&&(!field(id)?.opts||has(id));
-for(const f of m.fields){
- if(f.heading||!filled(f.id))continue;
- if(f.type){
-  if(f.type==='number'&&(!Number.isFinite(Number(v[f.id]))||Number(v[f.id])<=0)){warnings.push(f.label+'需為正數');continue;}
-  findings.push(`${f.en}: ${String(v[f.id]).trim()}${f.unit?' '+f.unit:''}.`);
-  if(!nonImaging.has(f.id)&&f.type==='number')assessed++;
- }else{
-  const o=chosen(f.id);if(!o){warnings.push(f.label+'選項無效');continue;}
-  let statement=o.en;
-  if(mode==='abd'&&n(f.id)===1&&((['stones','wall','pcf'].includes(f.id)&&n('gbview')===2)||(['hydro0','hydro1'].includes(f.id)&&n('renalview'+f.id.slice(-1))===2)))statement=statement.replace(/\.$/,'')+' in the visualized portion only; unvisualized portions are not assessed.';
-  findings.push(`${f.en}: ${statement}`);
-  if(has(f.id)&&!nonImaging.has(f.id)&&(!scopeFields.has(f.id)||unknown(f.id)))assessed++;
- }
-}
-if(!commonOptions.quality[Number(c.quality)]?.en)warnings.push('請記錄影像品質');
-if(!assessed)warnings.push('至少記錄一項實際影像評估結果（可選影像不足）；懷孕情境不算所見');
-if(Number(c.limitReason)===5&&!String(v.impression||'').trim())warnings.push('選擇其他技術限制時，請於醫師補充判讀說明');
-// A view marked nondiagnostic cannot support a definite finding or measurement.
-function viewGuard(view,children,unreadable=3){
- if(children.some(bodyValue)){
-  if(!has(view))warnings.push(field(view).label+'：請先記錄範圍');
-  else if(n(view)===unreadable&&children.some(id=>bodyValue(id)&&!unknown(id)))warnings.push(field(view).label+'無法判讀，與確定所見／量測衝突');
- }
-}
-if(mode==='abd'){
- viewGuard('gbview',['stones','sludge','wall','wallmm','murphy','pcf']);
- for(let i=0;i<2;i++){
-  viewGuard('renalview'+i,['hydro'+i]);
-  if(n('renalview'+i)===2&&n('hydro'+i)===1)notices.push((i?'左':'右')+'腎僅部分顯示：陰性文字僅適用於可見部分，無法排除未顯示部分的異常');
-  if([2,3,4].includes(n('hydro'+i)))imp.push(`${i?'Left':'Right'} hydronephrosis; correlate clinically for obstruction.`);
- }
- viewGuard('aortaview',['aortacm']);
- if(n('gbview')===2&&['stones','wall','pcf'].some(id=>n(id)===1))notices.push('膽囊僅部分顯示：陰性文字僅適用於可見部分，不產生完整陰性判讀');
- if([2,3].includes(n('stones')))imp.push('Cholelithiasis.');
- if(['wall','pcf','murphy'].some(id=>n(id)===2))imp.push('Biliary inflammatory findings require clinical correlation; an isolated finding does not establish acute cholecystitis.');
- if(n('stones')===1&&n('wall')===1&&n('murphy')===1&&n('pcf')===1&&n('gbview')===1)imp.push('No gallstones or secondary sonographic inflammatory signs identified on this focused gallbladder examination.');
- if(filled('aortacm')){
-  if(Number(v.aortacm)>=3)imp.push('Measured abdominal aortic diameter meets the size criterion for aneurysmal dilatation (>=3.0 cm).');
-  else if(n('aortaview')===1)imp.push('No abdominal aortic aneurysm identified in the visualized full abdominal aorta.');
- }
- if(n('aortaview')===1&&!filled('aortacm'))warnings.push('完整主動脈評估需填入最大外徑');
- for(const [measure,parent] of [['wallmm','wall'],['cbdmm','cbd'],['bowelcm','bowel'],['appmm','appendix']])if(filled(measure)&&(!has(parent)||unknown(parent)))warnings.push(field(measure).label+'需有可判讀的對應所見');
- if(n('bowel')===2)imp.push('Findings raise concern for bowel obstruction.');
- if(n('appendix')===2)imp.push('Findings are suspicious for appendicitis.');
- if([3,4].includes(n('appendix')))imp.push('Appendiceal assessment is indeterminate.');
-}
-if(mode==='trauma'){
- viewGuard('cardiacview',['peri'],4);
- const fluid=['ruq','luq','pelvis'];
- if(fluid.some(id=>n(id)===2))imp.push('Positive FAST for intraperitoneal free fluid in the documented window(s).');
- else if(fluid.every(id=>n(id)===1)&&n('peri')===1&&[1,2,3].includes(n('cardiacview'))&&Number(c.quality)===1)imp.push('FAST negative for intraperitoneal and pericardial fluid in all documented standard windows.');
- else imp.push('FAST is incomplete or indeterminate; this is not a complete negative FAST.');
- if(n('peri')===2)imp.push('Pericardial effusion identified.');
- for(let i=0;i<2;i++){
-  if(n('point'+i)===2)imp.push(`${i?'Left':'Right'} lung point identified, supporting pneumothorax in the clinical context.`);
-  else if(n('sliding'+i)===2)imp.push(`${i?'Left':'Right'} absent lung sliding is indeterminate for pneumothorax.`);
- }
-}
-if(mode==='ob'){
- if(!has('preg'))warnings.push('請記錄懷孕情境');
- viewGuard('uterus',['iup','endo','endomm','crl','msd']);
- if(n('preg')===2&&[2,3,4,5].includes(n('iup')))notices.push('驗孕陰性但可見妊娠結構：請確認病史與影像，必要時在補充欄說明');
- if([3,4,5].includes(n('iup')))imp.push(n('heart')===1&&n('heartloc')===1?'Intrauterine pregnancy with cardiac activity visualized.':'Intrauterine pregnancy visualized; intrauterine cardiac activity is not established by this report.');
- else if(n('preg')===1&&has('iup')&&n('extra')!==2)imp.push('No definite IUP established on this limited examination. Ectopic pregnancy is not excluded.');
- else if(n('preg')===1&&!has('iup')&&n('extra')!==2)imp.push('Pregnancy location was not established by this examination.');
- if(n('extra')===2)imp.push('Extrauterine gestational sac with yolk sac/embryo identified, consistent with ectopic pregnancy.');
- if(n('preg')===4)imp.push('Limited obstetric assessment; the cause of bleeding is not established.');
- if(n('preg')===2)imp.push('Limited gynecologic assessment; the cause of bleeding is not established.');
- if(has('heart')&&!has('heartloc'))warnings.push('請記錄心臟活動評估位置（可選位置不確定）');
- if(has('heart')&&n('heartloc')===1&&![4,5].includes(n('iup')))warnings.push('宮內心臟活動評估需有對應宮內胚胎／胎兒');
- if(has('heart')&&n('heartloc')===2&&n('extra')!==2)warnings.push('子宮外心臟活動評估需有對應子宮外妊娠結構');
- if(filled('fhr')&&n('heart')!==1)warnings.push('填寫心率前請確認已觀察到心臟活動');
- if(filled('crl')&&n('iup')!==4)warnings.push('CRL 需對應已顯示的宮內胚胎；其他位置請在補充欄記錄');
- if(filled('msd')&&![2,3,4].includes(n('iup')))warnings.push('MSD 需對應已顯示的宮內囊狀結構');
- if(filled('endomm')&&(!has('endo')||unknown('endo')))warnings.push('內膜厚度需有可判讀的子宮腔所見');
-}
-if(mode==='para'){
- if(!has('ascites')||v.safe===undefined||!has('method')||!has('performed'))warnings.push('請記錄腹水、路徑、超音波方式及穿刺狀態（可記錄無法判定）');
- const invasive=[2,3,4].includes(n('performed'));
- if(n('ascites')===1&&n('safe')===1)warnings.push('同次評估的「未見腹水」與「可用液體口袋」衝突；不同時間的變化請在醫師補充判讀說明');
- if(n('safe')===2||n('ascites')===1)imp.push('No suitable access window established at this assessment.');
- else if(n('safe')===1)imp.push('An accessible ascitic fluid pocket is identified at the documented site.');
- if(invasive){
-  if(n('safe')!==1||n('planes')!==1||n('doppler')!==1)notices.push('路徑／多平面／Doppler 有未完成或異常項目；應如實記錄當時情況，勿為消除提示改填已完成');
-  if(!has('consent')||!has('sterile')||!has('complication'))notices.push('同意、無菌或併發症尚未記錄；依實際處置階段於此處或獨立處置紀錄補充');
-  if(!has('site')||!has('position'))notices.push('穿刺位置／姿勢尚未記錄，請依實際情形補充');
- }
- if(n('method')===2&&invasive&&!has('maintained'))notices.push('靜態定位後的體位尚未確認；本報告不會自動宣稱體位維持');
- if(n('method')===3&&n('sterile')!==2)notices.push('即時導引的無菌探頭套與凝膠尚未確認，請據實記錄');
- if(n('performed')===1&&n('method')===3)warnings.push('未穿刺不能記錄已使用即時針尖導引');
- if(n('performed')===2&&!filled('volume'))notices.push('引流量尚未記錄，請在處置紀錄補充');
- if(filled('volume')&&[0,1,3].includes(n('performed')))warnings.push('引流量與穿刺狀態不符');
- if(n('performed')===1&&['appearance','samples','complication','consent','sterile'].some(bodyValue))notices.push('未進行穿刺但有處置欄位，請核對是否為本次事件');
- if(n('method')===2)imp.push('Ultrasound-assisted static site localization; not real-time needle guidance.');
- if(n('method')===3)imp.push('Real-time ultrasound-guided access documented.');
-}
-if(['abd','ob'].includes(mode)&&['ruq','luq','pelvis'].some(id=>n(id)===2))imp.push('Free intraperitoneal fluid identified; composition cannot be determined by ultrasound alone.');
-if(Number(c.quality)===3){
- const definite=m.fields.some(f=>f.id&&!nonImaging.has(f.id)&&!scopeFields.has(f.id)&&bodyValue(f.id)&&!unknown(f.id)&&!(mode==='abd'&&f.id==='appendix'&&n(f.id)===3)&&!(mode==='ob'&&['adnexa0','adnexa1'].includes(f.id)&&n(f.id)===3));
- if(definite)warnings.push('整體無診斷價值與可判讀所見／量測衝突；若部分可判讀，請改選受限但部分可判讀');
- imp.length=0;imp.push('Nondiagnostic examination. No diagnostic exclusion can be made from this study.');
-}
-if(!imp.length)imp.push('Focused findings as documented above.');
-if(v.impression)imp.push('Physician interpretation: '+v.impression);
-const limits=['Limited, goal-directed examination; findings apply only to the documented structures and sites.'];
-if(mode==='abd'){
- if(['hydro0','hydro1'].some(has))limits.push('Absence of hydronephrosis does not exclude ureterolithiasis or early obstruction.');
- if(has('aortaview'))limits.push('This examination does not exclude aortic rupture or dissection.');
- if(['stones','wall','pcf','cbd','murphy'].some(has))limits.push('Findings alone do not exclude cholecystitis or choledocholithiasis.');
-}
-if(mode==='trauma')limits.push('Negative or incomplete FAST/eFAST does not exclude traumatic injury; further assessment depends on the clinical context.');
-if(mode==='ob'){
- if([1,3].includes(n('preg')))limits.push('An absent definite IUP does not diagnose ectopic pregnancy; indeterminate findings require further assessment.');
- if([3,4].includes(n('iup'))&&n('preg')!==4)limits.push('An IUP does not exclude heterotopic pregnancy when clinically suspected.');
- if(n('heart')===2)limits.push('Absent cardiac activity alone does not establish pregnancy loss.');
- if(n('preg')===4)limits.push('POCUS does not exclude placental abruption or reliably exclude placenta previa; obstetric evaluation is required.');
-}
-if(mode==='para')limits.push('This assessment does not establish the etiology of ascites. Procedure details and post-procedure assessment must be documented separately if not recorded here.');
-if(commonOptions.limitReason[Number(c.limitReason)]?.en)limits.push(commonOptions.limitReason[Number(c.limitReason)].en);
-const lines=[m.title];
-if(mode==='ob')lines.push('Approach: Transabdominal.');
-lines.push(`Image quality: ${commonOptions.quality[Number(c.quality)]?.en||'[not recorded]'}`, '', 'FINDINGS', findings.join('\n')||'No imaging findings recorded.');
-lines.push('Unlisted structures/findings are not documented in this note.');
-lines.push('', 'IMPRESSION', imp.join(' '), 'Limitations: '+limits.join(' '));
-return {text:lines.join('\n'),warnings:[...new Set(warnings)],notices:[...new Set(notices)],assessed};
-}
-function update(){const r=buildReport(active,{...state.common,...values()},values());$('report').value=(r.warnings.length?'DRAFT — unresolved entries; do not paste into the medical record.\n\n':'')+r.text;$('count').textContent=r.assessed+' 項影像評估結果';$('issues').textContent=[...r.warnings.map(x=>'需修正：'+x),...r.notices.map(x=>'提醒：'+x)].join('；');const ready=!r.warnings.length&&$('review').checked;$('copy').disabled=!ready;$('status').textContent=ready?'已核對，可複製':'草稿';$('copyStatus').textContent='';}
-$('form').addEventListener('input',e=>{const el=e.target;if(!el.name)return;const v=el.dataset.scope==='common'?state.common:values();v[el.name]=el.type==='checkbox'?el.checked:el.value;$('review').checked=false;update();});
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){active=b.dataset.tab;render();}});$('review').addEventListener('change',update);
-$('copy').addEventListener('click',async()=>{const r=buildReport(active,{...state.common,...values()},values());if(r.warnings.length||!$('review').checked)return;try{await navigator.clipboard.writeText($('report').value);$('copyStatus').textContent='已複製，可貼入病歷。';}catch{$('report').focus();$('report').select();$('copyStatus').textContent='瀏覽器未允許直接複製。報告已全選，請按 Ctrl+C／⌘C。';}});
-$('traumaNormal').onclick=()=>{
- if(active!=='trauma')return;
- state.modules.trauma={quality:1,limitReason:0,ruq:1,luq:1,pelvis:1,cardiacview:1,peri:1,pleural0:1,sliding0:1,point0:1,pleural1:1,sliding1:1,point1:1};
- render();
-};
-$('newPatient').onclick=()=>$('resetDialog').showModal();$('cancelReset').onclick=()=>$('resetDialog').close();$('confirmReset').onclick=()=>{state={common:{},modules:{abd:{},trauma:{},ob:{},para:{}}};active='abd';$('resetDialog').close();render();};
-render();
-</script><script>$('sources').innerHTML=`
-<p><b>v1.3：</b>創傷頁新增 Normal 快捷按鈕，僅在主動點擊時覆寫創傷所見、影像品質、技術限制與補充判讀，產生指定正常報告。並非預設正常；套用後仍需醫師核對。已通過逐字報告比對及程式測試，尚未完成真實瀏覽器與臨床驗證。</p>
-<details open><summary>v1.2：依急診病歷流程精簡</summary><p>檢查資訊僅保留影像品質、主要技術限制；判讀與紀錄完成僅保留醫師補充判讀。病人、時間、執行者、適應症、探頭及影像保存等資訊由使用者於其他病歷頁面記錄，本工具不會讀取、預填或宣稱已核對那些內容。</p><p>陰道出血固定為經腹部掃描，報告明確標示 Transabdominal；不提供經陰道掃描選項。腹水引流移除局部麻醉及針／導管規格。其他技術限制可於醫師補充判讀說明。下方 v1.1 為歷史重審紀錄；涉及已移除欄位的介面說明已由本版取代。</p></details>
-
-<p><b>查核方式：</b>2026-12-06 初查、2026-12-08 重審：以 OpenEvidence 進行總覽與分題追問，再以學會原始文件及健保署「目前給付中的項目」交叉查核。這是供醫師核對的結構化紀錄工具，尚未經院內臨床驗證或健保申報單位核定。</p>
-
-<details><summary>v1.1 重審與使用界線（2026-12-08）</summary>
-<p>本版用於貼入急診病歷的有限 POCUS 所見。固定文字對應不代表診斷正確，醫師仍需確認實際影像、病人、檢查時間與判讀。未選項目不預設正常；明確選「未檢查」會記錄 Not assessed；影像不足不能與確定陰性混用。部分可見的陰性所見僅限可見部分。</p>
-<p>未歸檔、未完成 Doppler 或中止處置會據實記錄並提示；這不是建議略過操作步驟。矛盾輸入會阻止一鍵複製。腹水靜態定位不再自動附上維持體位，心臟活動位置需另外確認。自由文字無法由規則驗證，請逐句核對。</p>
-<p>文獻支持紀錄捕捉與完整性改善，尚未找到獨立勾選網頁優於病歷快捷片語、改善診斷結果的直接比較證據。美國申報研究不適用於台灣健保核定。</p>
-<ul><li><a target="_blank" rel="noopener" href="https://www.openevidence.com/ask/8895e29c-4de1-4b2c-9889-a3e506ad6554">OpenEvidence：工具比較與證據重審</a>（私人對話，需權限）；未取得的共識另以原始全文核對。</li>
-<li><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/36617844/">Thompson 2023</a>：單中心前後比較，完整記錄 POCUS 的急診就診比例由 13,514/209,725（6.4%）至 10,001/97,418（10.3%）。分母為全部急診就診，非所有已掃描個案；介入為整合流程，無法單獨歸因於模板。</li>
-<li><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/40319629/">Smalley 2025</a>：12 間急診、5,013 次 POCUS，缺少紀錄由 4.44% 至 1.45%；未測量內容正確率或病人結果。</li>
-<li><a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11044939/">跨專業 POCUS 共識 2024</a>：支持記錄檢查種類、適應症、所見與臨床解讀；屬共識，非介面優越性試驗。</li></ul>
-<p>本次完成程式邏輯與模擬事件驗證，尚未完成瀏覽器畫面／實際剪貼簿驗證、醫師影像審查或臨床試行。請先以虛構案例測試，再依院內流程試行；不能以通過程式測試宣稱已通過臨床驗證或健保核定。</p>
-</details>
-<details><summary>四個模組：證據如何反映在報告</summary><table><thead><tr><th>情境</th><th>實作重點</th><th>證據性質／限制</th></tr></thead><tbody>
-<tr><td>腹痛</td><td>膽囊、腎臟、主動脈、腸道／闌尾及游離液體逐項記錄；未顯示闌尾不輸出「排除闌尾炎」。主動脈全段顯示及填入尺寸後才可產生陰性 AAA 判讀。</td><td>學會操作指引、診斷研究及綜述；不同病灶與操作者準確度不同。膽囊壁、膽管、闌尾及腸徑不以單一數值自動確診。</td></tr>
-<tr><td>創傷</td><td>FAST 需右上腹、左上腹、骨盆及心包視窗完整且可判讀，才輸出完整陰性；eFAST 另記胸膜積液、肺滑動及 lung point。</td><td>陰性檢查不能排除器官、腸道或後腹膜損傷。肺滑動消失本身並非氣胸確診；結果只適用於實際掃描區域。</td></tr>
-<tr><td>陰道出血</td><td>早孕以宮內孕囊內卵黃囊／胚胎區分明確 IUP 與不確定結果；不依 hCG、CRL 或 MSD 自動宣告子宮外孕或流產。非孕期與中晚期另有適用限制。</td><td>ACR／ACOG／SRU 與 ACEP 指引。確診流產需要符合完整保守標準、影像品質及必要的追蹤時距；此工具不執行該診斷演算法。</td></tr>
-<tr><td>腹水</td><td>記錄液體口袋、部位、腹壁厚度、都卜勒、多平面路徑；靜態即刻定位與即時針尖導引互斥。引流量、外觀、檢體及併發症分別記錄。</td><td>SHM 2019 共識建議與臨床研究。小量或難以接近的腹水可考慮即時導引，並非所有病人都必須使用。沒有通用的最低安全口袋深度可供硬編碼。</td></tr></tbody></table></details>
-<details><summary>台灣健保：現行項目與申報界線</summary>
-<p>已直接查詢健保署現行給付清單。下列為<b>相關項目對照，不是自動申報建議</b>；網站不會把 FAST、自訂 POCUS 或靜態定位自動對應到特定醫令。</p>
-<table><thead><tr><th>醫令</th><th>官方名稱／範圍</th><th>實際應核對事項</th></tr></thead><tbody>
-<tr><td>19001C</td><td>腹部超音波</td><td>名稱涵蓋肝、膽囊、胰、脾、IVC、腹主動脈、腎等。局部檢查需如實記錄實際範圍，不得為申報補寫未檢查器官。</td></tr>
-<tr><td>19009C</td><td>腹部超音波，追蹤性</td><td>是否屬追蹤檢查須依實際服務及院內規則判定，非「有限 POCUS」的自動替代碼。</td></tr>
-<tr><td>19005C</td><td>其他超音波</td><td>本節未列項目之相關代碼；不能由「創傷」情境直接推定可申報。</td></tr>
-<tr><td>19003C</td><td>婦科超音波</td><td>不含杜卜勒及立體組像；不得同時申報 19011C、19013C。</td></tr>
-<tr><td>19010C</td><td>產科超音波</td><td>不含杜卜勒及立體組像；不得同時申報 19011C。實際產科檢查範圍仍需符合服務內容。</td></tr>
-<tr><td>19007C</td><td>超音波導引（組織切片、抽吸、注射等）</td><td>官方註記：實施導引下處置，除本項外應加報第二章第一節第二十二項診斷穿刺；基層總額另有專任醫師限制。僅評估腹水或標記位置是否符合申報須由申報單位核對，不套用美國 CPT 規則。</td></tr>
-</tbody></table>
-<p><b>仍需在院內完成：</b>病人與就診對應、實際檢查日期時間、醫師身分及電子簽署、代表影像保存與可追溯性、醫療必要性及醫令範圍核對。這些是臨床文件完整性與申報查核事項；不能把本工具自訂的欄位檢核一概視為健保明文規定。已保存報告不等於影像已歸檔，也不等於保證核付。</p>
-<p><a target="_blank" rel="noopener" href="https://info.nhi.gov.tw/INAE5000/INAE5001S01">健保署支付標準查詢（以服務日生效版本為準）</a> · <a target="_blank" rel="noopener" href="https://www.nhi.gov.tw/ch/lp-3778-1.html">健保署支付標準公告及下載</a></p></details>
-<details><summary>OpenEvidence 查核與原始參考文獻</summary>
-<p>OpenEvidence 對部分問題未能取得原始學會全文，並明確標記未驗證。這些缺口以 ACEP 官方教學與政策、WSES 原始指引補查；未取得充分支持的數值不作自動確診門檻。未宣稱全部建議都來自 2026 新研究，也未將共識等同高品質 RCT。</p>
+@media(min-width:1021px) and (max-width:1260px){.tab{gap:7px;padding-inline:9px;font-size:13px}.tab svg{width:25px}.tab small{font-size:11px}}
+@media(min-width:851px) and (max-width:970px){.pair .btnset button{padding-inline:4px;font-size:11px}.pair{gap:2px}.btnset button{padding-inline:7px}}
+@media(max-width:420px){.row{gap:7px}.btnset button{font-size:12px;padding:7px}.pair .btnset button{padding-inline:4px}.bar{margin-bottom:5px}#keys{display:none}#toast{bottom:auto;top:9px;width:calc(100% - 32px);text-align:center;pointer-events:none}.top .tools button{padding:6px}.top .tools button svg{width:14px}h1{font-size:17px}.top .identity{gap:5px}}
+</style>
+</head>
+<body>
+<header><div class="frame top">
+<div class="identity"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#066761"/><path d="M20 7 6 26q14 13 28 0Z" fill="#95e8ce"/><path d="M14.3 15q5.7 5 11.4 0M10.3 21q9.7 8 19.4 0" fill="none" stroke="#066761" stroke-width="2.2"/><path d="M20 7 6 26q14 13 28 0Z" fill="none" stroke="white" stroke-width="1.6" stroke-linejoin="round"/></svg>
+<h1>POCUS Note</h1><span class="version">v2.0</span></div>
+<div class="tools"><span class="local"><i data-icon="lock"></i>Local only</span>
+<button id="guide" class="plain"><i data-icon="book"></i>Guide</button>
+<button id="new" class="border"><i data-icon="plus"></i>New patient</button></div>
+</div></header>
+<main class="frame">
+<noscript>Enable JavaScript to create a report.</noscript>
+<nav id="tabs" aria-label="Exam templates"></nav>
+<div class="workspace">
+<section class="panel formPanel" aria-label="Examination">
+<div class="formHead"><h2 id="title"></h2><div class="tools">
+<button id="undo" class="plain" disabled><i data-icon="undo"></i>Undo</button>
+<button id="clear" class="plain" disabled><i data-icon="clear"></i>Clear</button></div></div>
+<div id="form"></div>
+</section>
+<aside class="panel preview" aria-label="Report preview">
+<div class="reportHead"><h2><i data-icon="file"></i>Report</h2><div id="formats" class="switch" aria-label="Report length" role="group">
+<button id="brief" aria-pressed="true">Concise</button><button id="long" aria-pressed="false">Detailed</button></div></div>
+<div id="paper" tabindex="0" aria-label="Report text"></div>
+<div id="control">
+<div id="status" role="status"></div>
+<label class="review"><input type="checkbox" id="review" autocomplete="off"><span>I verified the findings and the target patient.</span></label>
+<button id="copy" disabled><i data-icon="copy"></i><span id="copyLabel">Copy report</span><kbd id="keys">Ctrl ↵</kbd></button>
+</div>
+</aside>
+</div>
+<footer><span>ED documentation only. Keep patient identifiers in the medical record.</span><button id="refs">Clinical references</button></footer>
+</main>
+<dialog id="help" aria-labelledby="hTitle"><div class="formHead"><h2 id="hTitle">Using POCUS Note</h2><button class="plain" id="closeHelp" aria-label="Close guide"><i data-icon="x"></i></button></div>
+<div class="helpBody">
+<p>Choose a template for the examination performed. Each tab holds a separate note for the same patient. A dot marks a tab with entries. Use additional views within a tab to include more findings in one report.</p>
+<h3>Record only what you assessed</h3>
+<p>Blank rows are omitted. Choose <strong>Limited</strong> for a view that cannot answer the question. Select an option again to remove it. Presets describe the views they include. Only use a preset if every statement matches the examination. Review the generated wording after any edit.</p>
+<p>The standard eFAST preset includes all three abdominal windows, the pericardium, both pleural spaces and bilateral anterior lung sliding. It does not specify the cardiac approach or a lung point search. The expanded preset requires each additional observation.</p>
+<h3>Review and copy</h3>
+<p>Verify the patient, study, laterality, findings, limitations and interpretation. Use Copy report or Ctrl / Command + Enter after checking the review box. A new patient clears all notes and undo history. Resetting the page does not clear your system clipboard.</p>
+<h3>Scope and privacy</h3>
+<p>For clinicians documenting limited emergency ultrasound. No patient identifiers. This page has no record integration, tracking, external scripts or saved form history. Entries remain in this tab until reset or reload. The clipboard and medical record are managed separately.</p>
+<p>Document the indication, patient, time, operator and other required metadata in the linked record. Follow local requirements for image retention, procedure documentation, escalation and signature. This tool has not undergone local clinical validation or Taiwan NHI billing approval.</p>
+<h3 id="references">Clinical references</h3>
+<p>Reviewed December 14, 2026. These sources inform the wording and limitations. They do not validate the software.</p>
 <ul>
-<li><a target="_blank" rel="noopener" href="https://www.openevidence.com/ask/2ca218cb-b304-45ef-8f0e-2ec5e4b8ffe0">OpenEvidence：總覽查核</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.openevidence.com/ask/e72f6462-aeab-4efa-bf91-03132ccb9ddf">OpenEvidence：腹痛與 FAST/eFAST 詳細追問</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.openevidence.com/ask/2da9923d-d438-4b7c-a613-725766f89975">OpenEvidence：婦產科與腹水詳細追問</a>（帳號內私人對話，需權限）</li>
-<li><a target="_blank" rel="noopener" href="https://www.openevidence.com/ask/b83615b8-e7ab-4ac5-994c-9b6cd2862896">OpenEvidence：扭轉、胎盤早剝與 hCG 最後補查</a>。扭轉主要學會意見針對青少年；成人延伸另參照混合族群統合分析。胎盤早剝在此輪以影像綜述支持，未宣稱已讀到 RCOG 原始文件。</li><li><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/31348225/">ACOG Committee Opinion 783，2019</a>；<a target="_blank" rel="noopener" href="https://doi.org/10.1002/uog.24976">Garde et al. torsion meta-analysis，2023</a>；<a target="_blank" rel="noopener" href="https://doi.org/10.1002/uog.24816">Placental Doppler review，2022</a>。均由 OpenEvidence 查核，清楚區分原始指引與綜述。</li><li><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/37596025/">ACEP Ultrasound Guidelines，2023，PMID 37596025</a>：已確認書目；OpenEvidence 未取得全文，未把本工具全部視窗與數值宣稱為該版逐字規定。</li>
-<li><a target="_blank" rel="noopener" href="https://www.acep.org/administration/reimbursement/reimbursement-faqs/ultrasound-faqs/">ACEP Ultrasound FAQ，2026 更新</a>：患者、適應症、視窗、所見、判讀、執行醫師與保存等紀錄架構；其中 CPT 計價不適用於台灣。</li>
-<li><a target="_blank" rel="noopener" href="https://doi.org/10.1002/uog.70122">ISUOG Practice Guidelines: POCUS in obstetrics and gynecology，2026</a>（2025-11 線上發表；PMID 41185159）：由 OpenEvidence 找到並交叉確認原始期刊來源；依臨床情境支持婦產科 POCUS，不代表完整產科檢查可由有限掃描取代。</li><li>ACEP Sonoguide：<a target="_blank" rel="noopener" href="https://www.acep.org/sonoguide/basic/gallbladder">膽囊</a>、<a target="_blank" rel="noopener" href="https://www.acep.org/sonoguide/basic/renal-ultrasound">腎臟</a>、<a target="_blank" rel="noopener" href="https://www.acep.org/sonoguide/basic/fast">FAST</a>、<a target="_blank" rel="noopener" href="https://www.acep.org/sonoguide/basic/aorta/">腹主動脈</a>、<a target="_blank" rel="noopener" href="https://www.acep.org/sonoguide/basic/lung">肺超音波</a>。屬官方操作教學，並非獨立 GRADE 指引。</li>
-<li><a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1186/s13017-022-00418-y">WSES bowel injury guideline，2022</a>：FAST 的限制與依臨床風險進一步 CT／觀察。</li>
-<li><a target="_blank" rel="noopener" href="https://www.acep.org/patient-care/clinical-policies/early-pregnancy">ACEP Early Pregnancy Clinical Policy，2016／2017</a>：有症狀孕婦不因 hCG 低而省略超音波；不確定結果不能以 hCG 排除子宮外孕。</li>
-<li><a target="_blank" rel="noopener" href="https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=28">ACR–ACOG–AIUM–SMFM–SRU obstetric ultrasound parameter</a>：明確 IUP 與掃描紀錄；<a target="_blank" rel="noopener" href="https://linkinghub.elsevier.com/retrieve/pii/S1546-1440(25)00497-1">ACR First Trimester Vaginal Bleeding，2025 update</a>（由 OpenEvidence 檢索摘要查核）。</li>
-<li><a target="_blank" rel="noopener" href="https://doi.org/10.1056/NEJMra1302417">SRU pregnancy viability consensus，2013</a>；<a target="_blank" rel="noopener" href="https://doi.org/10.1097/AOG.0000000000002899">ACOG Early Pregnancy Loss，2018</a>：採保守診斷，避免以單一心搏陰性或尺寸自動診斷流產。</li>
-<li><a target="_blank" rel="noopener" href="https://shmpublications.onlinelibrary.wiley.com/doi/10.12788/jhm.3095">SHM ultrasound guidance for adult paracentesis，2019</a>，PMID 30604780，DOI 10.12788/jhm.3095：液體量、血管、多平面、即刻標記與即時導引。</li>
-</ul></details>`;
-</script></body></html>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11044939/">Interdisciplinary consensus on POCUS documentation</a></li>
+<li><a href="https://www.acep.org/siteassets/sites/acep/media/ultrasound/usimagingcriteriacompendium.pdf">ACEP emergency ultrasound imaging criteria</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37855790/">Biliary POCUS diagnostic accuracy</a></li>
+<li><a href="https://www.acep.org/patient-care/clinical-policies/appendicitis">ACEP appendicitis clinical policy</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/31317856/">Diagnostic accuracy of eFAST</a> and <a href="https://www.acep.org/sonoguide/basic/lung">ACEP lung ultrasound</a></li>
+<li><a href="https://publications.smfm.org/publications/572-a-lexicon-for-first-trimester-us-society-of/">SRU first-trimester ultrasound lexicon</a></li>
+<li><a href="https://doi.org/10.1002/uog.70122">ISUOG POCUS in obstetrics and gynecology</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8021127/">SHM ultrasound guidance for paracentesis</a></li>
+</ul></div></dialog>
+<dialog id="confirm" aria-labelledby="prompt"><h2 id="prompt">Start a new patient?</h2><p>All six notes and their undo history will be cleared. The clipboard will remain unchanged.</p><div class="actions"><button class="border" id="cancel">Cancel</button><button id="reset">Clear all notes</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
+const original="TRAUMA POINT-OF-CARE ULTRASOUND (FAST / eFAST)\nImage quality: Adequate for the focused clinical question.\n\nFINDINGS\nRUQ hepatorenal, caudal liver and subphrenic views: No free fluid visualized in the assessed window.\nLUQ splenorenal, perisplenic and subphrenic views: No free fluid visualized in the assessed window.\nSuprapubic longitudinal and transverse views: No free fluid visualized in the assessed window.\nCardiac window: Subxiphoid view obtained.\nPericardial fluid: No pericardial effusion visualized.\nRight supradiaphragmatic pleural fluid: No pleural fluid visualized.\nRight anterior chest lung sliding: Lung sliding is present at the examined sites.\nRight lung point: Not visualized; absence does not exclude pneumothorax.\nLeft supradiaphragmatic pleural fluid: No pleural fluid visualized.\nLeft anterior chest lung sliding: Lung sliding is present at the examined sites.\nLeft lung point: Not visualized; absence does not exclude pneumothorax.\nUnlisted structures/findings are not documented in this note.\n\nIMPRESSION\nFAST negative for intraperitoneal and pericardial fluid in all documented standard windows.\nLimitations: Limited, goal-directed examination; findings apply only to the documented structures and sites. Negative or incomplete FAST/eFAST does not exclude traumatic injury; further assessment depends on the clinical context.";
+const templates={
+ upper:['Upper abdomen','Gallbladder & ducts','Upper abdominal pain','FOCUSED BILIARY ULTRASOUND'],
+ flank:['Flank pain','Kidneys & bladder','Flank pain','FOCUSED RENAL ULTRASOUND'],
+ lower:['Lower abdomen','Bowel & pelvis','Lower abdominal pain','FOCUSED LOWER ABDOMINAL ULTRASOUND'],
+ trauma:['Trauma','FAST / eFAST','Trauma · FAST / eFAST','TRAUMA POINT-OF-CARE ULTRASOUND'],
+ ob:['Vaginal bleeding','Transabdominal','Transabdominal pelvic scan','FOCUSED TRANSABDOMINAL PELVIC ULTRASOUND'],
+ para:['Paracentesis','Fluid & access','Paracentesis','ULTRASOUND ASSESSMENT FOR PARACENTESIS']
+};
+const modes=Object.keys(templates),abdomen=modes.slice(0,3),sides=['Right','Left'];
+const fast={quality:'a',ruq:'no',luq:'no',pelvis:'no',peri:'no'};
+const efast={...fast,pleuraR:'no',pleuraL:'no',slidingR:'yes',slidingL:'yes'};
+const gb={quality:'a',gbView:'full',stones:'no',wall:'no',pcf:'no'};
+const presets={gb,duct:{...gb,cbd:'no'},renal:{quality:'a',rightView:'full',leftView:'full',right:'no',left:'no'},fast,efast,original:{...efast,cardiac:'sub',pointR:'no',pointL:'no'}};
+const numeric={
+ wallMM:['Anterior gallbladder wall','mm','wall'],stoneMM:['Largest gallstone','mm','stones'],cbdMM:['Common bile duct diameter','mm','cbd'],
+ appMM:['Appendiceal outer diameter','mm','app'],bowelCM:['Maximum small bowel diameter','cm','bowel'],aortaCM:['Maximum aortic AP diameter, outer to outer','cm','aorta'],
+ rate:['M-mode heart rate','bpm','pregView'],msd:['Mean sac diameter','mm','pregView'],crl:['Crown-rump length','mm','pregView'],endoMM:['Endometrial thickness','mm','cavity'],
+ depth:['Skin to fluid depth','cm','fluid'],pocket:['Pocket depth','cm','fluid'],thickness:['Abdominal wall thickness','cm','site'],volume:['Volume removed','mL','outcome']
+};
+const allowed={stoneMM:['yes','neck'],appMM:['normal','susp','partial'],aortaCM:['full','part'],rate:['beat','fbeat'],msd:['sac','yolk','beat','silent','embryo'],crl:['beat','silent','embryo'],depth:['small','mod','large'],pocket:['small','mod','large'],volume:['done','stopped']};
+const validFor=(k,x)=>allowed[k]?allowed[k].includes(x[numeric[k][2]]):!!x[numeric[k][2]]&&!['lim','na'].includes(x[numeric[k][2]]);
+const filled=v=>v!=null&&String(v).trim()!=='';
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function list(a){return a.length<3?a.join(' and '):a.slice(0,-1).join(', ')+' and '+a.at(-1)}
+function conflicting(id,x){
+ const p=presets[id];
+ return Object.keys(p).some(k=>filled(x[k])&&x[k]!==p[k])||!!x.reason||
+ (['fast','efast','original'].includes(id)&&x.cardiac==='lim')||
+ (['efast','original'].includes(id)&&['R','L'].some(s=>x['point'+s]==='yes'));
+}
+const windowNames={ruq:'RUQ',luq:'LUQ',pelvis:'pelvis'};
+const windowDetail={ruq:'Right upper quadrant',luq:'Left upper quadrant',pelvis:'Pelvis'};
+function build(mode,x,detail=false){
+ const errors=[],alerts=[],findings=[],primary=[],summary=[],limits=[],nondx=[];
+ let count=0,definite=0,heading=templates[mode][3];
+ const add=t=>{if(t)findings.push(t)};
+ const main=t=>{if(t)primary.push(t)};
+ const line=t=>{if(t)summary.push(t)};
+ const limit=t=>{if(t)limits.push(t)};
+ const error=t=>errors.push(t);
+ const note=t=>alerts.push(t);
+ function observe(t,unc=false){if(t){add(t);count++;if(!unc)definite++}}
+ function limited(name){const t=cap(name)+' assessment is indeterminate.';observe(t,true);nondx.push(t)}
+ function show(k,name,map,highlight=[]){
+  const v=x[k];if(!v)return;
+  if(v==='lim'){limited(name);return}
+  if(v==='na'){add(cap(name)+' was not assessed.');return}
+  if(map[v]){observe(map[v]);if(highlight.includes(v))main(map[v])}
+ }
+ const quality={a:'Adequate',l:'Limited but partially diagnostic',n:'Nondiagnostic'}[x.quality];
+ if(!quality)error('Select image quality.');
+ const reason={gas:'Bowel gas',habitus:'Body habitus',pain:'Pain or limited cooperation',bladder:'Underfilled bladder',dressing:'Dressings',air:'Subcutaneous air',other:'Other limitation'}[x.reason];
+ if(x.quality==='a'&&x.reason)error('Review the technical limitation and image quality.');
+ if(x.reason==='other'&&!filled(x.comment))error('Describe the limitation in Physician interpretation.');
+ if(['l','n'].includes(x.quality)&&!reason)note('Add the main technical limitation if known.');
+ const qualityLine='Image quality: '+(quality||'[select quality]')+(reason?' ('+reason.toLowerCase()+')':'')+'.';
+ const view=(v,name,full)=>{
+  if(v==='lim')limited(name);
+  if(v==='part'){add(name+' only partially visualized.');limit(name+' findings apply only to the visualized portion.')}
+  if(v==='full'&&detail)add(full);
+ };
+ const hasAny=keys=>keys.some(k=>filled(x[k]));
+ const flags=['ruq','luq','pelvis'];
+ const positive=flags.filter(k=>x[k]==='yes'),negative=flags.filter(k=>x[k]==='no');
+ const abdominal=abdomen.includes(mode);
+ if(abdominal){
+  const groups=[hasAny(['gbView','stones','pcf','wall','sludge','murphy','cbd']),hasAny(['rightView','leftView','right','left','bladder','stoneR','stoneL']),hasAny(['app','bowel','abscess','thick','hernia','motility']),!!x.aorta,hasAny(flags)];
+  if(groups.filter(Boolean).length>1||groups.some(Boolean)&&!groups[abdomen.indexOf(mode)])heading='FOCUSED ABDOMINAL ULTRASOUND';
+  if(groups[3]&&groups.filter(Boolean).length===1)heading='FOCUSED ABDOMINAL AORTIC ULTRASOUND';
+  if(x.gbView==='lim'&&['stones','pcf','wall','sludge','murphy'].some(k=>x[k]&&!['lim','na'].includes(x[k])))error('Reconcile the nondiagnostic gallbladder view with the recorded findings.');
+  view(x.gbView,'Gallbladder','The gallbladder was visualized in long and short axes, including the neck.');
+  const part=x.gbView==='part'?' in the visualized portion':'';
+  show('stones','Gallstone',{no:'No gallstones seen'+part+'.',yes:'Gallstones are visualized.',neck:'A possible impacted stone is seen at the gallbladder neck.'});
+  show('wall','Gallbladder wall',{no:'No gallbladder wall thickening seen'+part+'.',yes:'The gallbladder wall is thickened.'});
+  show('pcf','Pericholecystic fluid',{no:'No pericholecystic fluid seen'+part+'.',yes:'Pericholecystic fluid is present.'});
+  show('murphy','Sonographic Murphy sign',{no:'Sonographic Murphy sign is negative.',yes:'Sonographic Murphy sign is positive.'});
+  show('cbd','Common bile duct',{no:'No dilatation of the visualized common bile duct.',yes:'The visualized common bile duct is dilated.'},['yes']);
+  show('sludge','Biliary sludge',{no:'No sludge seen'+part+'.',yes:'Biliary sludge is present.'},['yes']);
+  const inflamm=['wall','murphy','pcf'].filter(k=>x[k]==='yes');
+  if(x.stones==='neck')main('Possible impacted gallstone at the gallbladder neck.');
+  if(x.stones==='yes')main('Cholelithiasis.');
+  if(inflamm.length)main(cap(list(inflamm.map(k=>({wall:'gallbladder wall thickening',murphy:'positive sonographic Murphy sign',pcf:'pericholecystic fluid'})[k])))+'. Correlate clinically for cholecystitis.');
+  if(x.stones==='no'&&x.gbView==='full'&&x.wall==='no'&&x.pcf==='no')line('No gallstones, wall thickening or pericholecystic fluid visualized.');
+  else if(x.stones==='no')line('No gallstones visualized'+part+'.');
+  if(x.cbd==='no'&&!x.stones)line('No dilatation in the assessed duct segment.');
+  if(groups[0]&&!inflamm.length)limit('This focused examination does not exclude cholecystitis.');
+  for(const s of sides){
+   const k=s.toLowerCase(),v=x[k],scope=x[k+'View'];
+   view(scope,s+' kidney',s+' kidney visualized in long and short axes.');
+   if(scope==='lim'&&v&&!['lim','na'].includes(v))error('Reconcile the '+k+' kidney view and hydronephrosis result.');
+   if(v==='no')observe('No hydronephrosis in the '+(scope==='part'?'visualized portion of the ':'')+k+' kidney.');
+   else if(['mild','moderate','severe'].includes(v)){const t=cap(v)+' '+k+' hydronephrosis.';observe(t);main(t)}
+   else if(v==='lim')limited(s+' hydronephrosis');
+   else if(v==='na')add(s+' hydronephrosis was not assessed.');
+   show('stone'+s[0],s+' urinary calculus',{renal:'Suspected '+k+' renal calculus.',uvj:'Suspected calculus at the '+k+' ureterovesical junction.',upj:'Suspected calculus at the '+k+' ureteropelvic junction.'},['renal','uvj','upj']);
+  }
+  if(x.left==='no'&&x.right==='no'&&![x.leftView,x.rightView].includes('part'))line('No hydronephrosis on either side.');
+  else for(const k of ['right','left'])if(x[k]==='no')line('No '+k+' hydronephrosis in the visualized region.');
+  if(x.right==='no'||x.left==='no')limit('Ureterolithiasis is not excluded.');
+  show('bladder','Bladder',{normal:'The bladder is not distended.',full:'The bladder is distended.',empty:'The bladder is underfilled, limiting assessment.'},['full']);
+  show('bowel','Small bowel',{no:'No small bowel dilatation in the examined regions.',yes:'Dilated small bowel loops are seen.'},['yes']);
+  show('motility','Small bowel peristalsis',{normal:'Peristalsis is present.',low:'Reduced peristalsis in visualized bowel.',tofro:'To-and-fro movement of bowel contents.'},['low','tofro']);
+  show('thick','Bowel wall',{yes:'Bowel wall thickening is present.',no:'No wall thickening seen in the examined bowel.'},['yes']);
+  show('hernia','Inguinal hernia',{right:'Suspected right inguinal hernia.',left:'Suspected left inguinal hernia.',both:'Suspected bilateral inguinal hernias.'},['right','left','both']);
+  show('abscess','Periappendiceal collection',{yes:'A periappendiceal collection is visualized.',no:'No periappendiceal collection identified.'},['yes']);
+  if(x.app==='normal'){observe('The appendix is fully visualized and compressible.');line('Fully visualized, compressible appendix.')}
+  if(x.app==='susp'){observe('A noncompressible blind-ending tubular structure is visualized.');main('Findings are suspicious for appendicitis.')}
+  if(['unseen','partial','lim'].includes(x.app)){
+   observe({unseen:'The appendix is not visualized.',partial:'The appendix is only partially visualized.',lim:'Appendiceal assessment is limited.'}[x.app],true);
+   line('Appendiceal assessment is indeterminate. Appendicitis is not excluded.');
+  }
+  if(x.app==='normal'&&x.abscess==='yes')note('Review the appendiceal findings and the adjacent collection.');
+  if(x.aorta){
+   view(x.aorta,'Abdominal aorta','The abdominal aorta was visualized from the proximal segment to the bifurcation in two planes.');
+   if(x.aorta==='full'&&!filled(x.aortaCM))error('Enter the maximum AP aortic diameter in cm.');
+   if(x.aorta==='part'&&!x.aortaCM){count++;line('Abdominal aortic assessment is incomplete.')}
+   if(x.aortaCM&&x.aorta!=='lim'){count++;definite++;const d=Number(x.aortaCM);
+    if(d>=3)main('Abdominal aortic dilatation measuring '+x.aortaCM+' cm in the assessed segment.');
+    else if(x.aorta==='full')line('Maximum measured AP diameter of the abdominal aorta is '+x.aortaCM+' cm.');
+    else line('Partial aortic assessment. An aneurysm is not excluded.');
+   }
+   limit('This scan does not exclude aortic rupture or dissection.');
+  }
+ }
+ if(abdominal||mode==='trauma'||mode==='ob'){
+  if(detail){
+   for(const k of flags)if(['yes','no'].includes(x[k]))observe(windowDetail[k]+': '+(x[k]==='yes'?'Free fluid is present.':'No free fluid visualized.'));
+  }else{
+   if(positive.length)observe('Free fluid is seen in the '+list(positive.map(k=>windowNames[k]))+'.');
+   if(negative.length)observe('No free fluid seen in the '+list(negative.map(k=>windowNames[k]))+'.');
+  }
+  for(const k of flags){
+   if(x[k]==='lim')limited(windowDetail[k]+' free fluid');
+   if(x[k]==='na')add(windowDetail[k]+' not assessed for free fluid.');
+  }
+  if(positive.length)main('Intraperitoneal free fluid in the '+list(positive.map(k=>windowNames[k]))+'.');
+  if(abdominal&&negative.length&&!positive.length)line('No free fluid at the assessed sites.');
+ }
+ if(mode==='trauma'){
+  const extended=hasAny(['pleuraR','pleuraL','slidingR','slidingL','pointL','pointR','pulseL','pulseR','blineL','blineR']);
+  heading+=extended?' (eFAST)':' (FAST)';
+  if(x.cardiac==='lim'&&['yes','no'].includes(x.peri))error('An unreadable cardiac window cannot support a definite pericardial finding.');
+  if(x.cardiac==='lim')limited('Cardiac window');
+  else if(x.cardiac)add('Cardiac window: '+({sub:'Subxiphoid',para:'Parasternal',both:'Subxiphoid and parasternal'})[x.cardiac]+'.');
+  show('peri','Pericardial fluid',{no:'No pericardial effusion visualized.',yes:'Pericardial effusion is present.'},['yes']);
+  const complete=flags.concat('peri').every(k=>['yes','no'].includes(x[k]));
+  const neg=negative.length===3&&x.peri==='no'&&x.quality==='a'&&x.cardiac!=='lim';
+  const thoraxNeg=['R','L'].every(s=>x['pleura'+s]==='no'&&x['sliding'+s]==='yes'&&!['yes','lim'].includes(x['point'+s]));
+  const pairedFluid=!detail&&x.pleuraR==='no'&&x.pleuraL==='no';
+  const pairedSlide=!detail&&x.slidingR==='yes'&&x.slidingL==='yes';
+  if(pairedFluid)observe('No pleural effusion visualized on either side.');
+  if(pairedSlide)observe('Lung sliding is present at the anterior sites examined bilaterally.');
+  for(const side of sides){
+   const s=side[0],sl=x['sliding'+s],pt=x['point'+s];
+   if(!pairedFluid)show('pleura'+s,side+' pleural fluid',{yes:side+' pleural fluid is present.',no:'No '+side.toLowerCase()+' pleural fluid visualized.'},['yes']);
+   if(!pairedSlide)show('sliding'+s,side+' anterior lung sliding',{yes:side+' anterior lung sliding is present at the examined sites.',no:side+' anterior lung sliding is absent at the examined sites.'});
+   show('point'+s,side+' lung point',{yes:side+' lung point identified.',no:side+' lung point sought but not visualized.'});
+   show('pulse'+s,side+' lung pulse',{yes:side+' lung pulse is present.',no:side+' lung pulse is not visualized.'});
+   show('bline'+s,side+' B-lines',{yes:side+' B-lines are present.',no:side+' B-lines are not visualized.'});
+   if(pt==='yes'){
+    main(side+' lung point supports pneumothorax in the appropriate clinical setting.');
+    if(sl==='yes'&&!filled(x.comment))error('Specify the distinct '+side.toLowerCase()+' sites for sliding and lung point in Physician interpretation.');
+   }else if(sl==='no')main(side+' lung sliding is absent. This finding alone is nonspecific for pneumothorax.');
+   if(pt==='no'&&sl!=='yes')limit('An absent lung point does not exclude pneumothorax.');
+  }
+  if(neg&&thoraxNeg&&!primary.length)line('Negative eFAST at the examined sites.');
+  else if(neg)line('No intraperitoneal or pericardial fluid in the standard FAST windows.');
+  else if(complete&&negative.length===3&&x.peri==='yes')line('No free fluid seen in the RUQ, LUQ or pelvis.');
+  else if(!complete&&hasAny([...flags,'peri','cardiac']))line('FAST assessment is incomplete or indeterminate.');
+  else if(complete&&!primary.length)line('No fluid visualized in the assessed FAST windows on this limited study.');
+  if(extended&&!['R','L'].every(s=>['yes','no'].includes(x['pleura'+s])&&['yes','no'].includes(x['sliding'+s])))limit('Thoracic assessment is limited to the documented findings.');
+  limit('This examination does not exclude traumatic injury.');
+ }
+ if(mode==='ob'){
+  const early=x.context==='early',late=x.context==='late',pv=x.pregView;
+  if(!x.context)error('Select the pregnancy context.');
+  if(x.context)findings.unshift({early:'Early pregnancy or positive pregnancy test.',late:'Second- or third-trimester pregnancy.',unknown:'Pregnancy status unknown.',negative:'Pregnancy test negative.'}[x.context]);
+  view(x.uterus,'Uterus','Uterus visualized in sagittal and transverse planes.');
+  if(x.uterus==='lim'&&[pv,x.cavity].some(v=>v&&v!=='lim'))error('Check uterine visibility against the recorded findings.');
+  if(pv&&!early&&!late)error('Review the pregnancy context and intrauterine findings.');
+  const obViews={
+   beat:['An embryo with cardiac activity is seen in a normally located intrauterine gestational sac.','Intrauterine pregnancy with cardiac activity.'],
+   yolk:['A normally located intrauterine gestational sac contains a yolk sac.','Intrauterine pregnancy visualized.'],
+   sac:['An intrauterine sac-like structure is seen without a definite yolk sac or embryo.','No definite intrauterine pregnancy established.'],
+   silent:['An intrauterine embryo is seen without demonstrable cardiac activity.','Intrauterine pregnancy. Cardiac activity not demonstrated.'],
+   embryo:['An embryo is visualized in a normally located intrauterine gestational sac.','Intrauterine pregnancy visualized.'],
+   none:['No definite intrauterine pregnancy identified on this transabdominal scan.','Intrauterine pregnancy not established.'],
+   fbeat:['An intrauterine fetus with cardiac activity is visualized.','Fetal cardiac activity present.'],
+   fsilent:['An intrauterine fetus is seen without demonstrable cardiac activity.','Fetal cardiac activity not demonstrated.'],
+   fetus:['An intrauterine fetus is visualized.','Limited obstetric assessment.']
+  };
+  if(obViews[pv]){observe(obViews[pv][0]);(pv.includes('silent')?main:line)(obViews[pv][1])}
+  if(pv==='lim')limited('Intrauterine pregnancy');
+  if(['silent','fsilent'].includes(pv))limit('This finding alone does not establish pregnancy loss.');
+  if(early&&(!pv||['lim','none','sac'].includes(pv))&&x.extra!=='yes'){
+   if(!pv||pv==='lim')line('Pregnancy location is not established on this examination.');
+   limit('Ectopic pregnancy is not excluded.');
+  }
+  show('extra','Extrauterine pregnancy',{yes:'An extrauterine gestational sac containing a yolk sac or embryo is seen.',no:'No definite extrauterine gestational sac is visualized.'});
+  if(x.extra==='yes')main('Extrauterine gestational structures consistent with ectopic pregnancy.');
+  show('extraBeat','Extrauterine cardiac activity',{yes:'Cardiac activity is seen in an extrauterine embryo.',no:'No cardiac activity demonstrated in the visualized extrauterine embryo.'});
+  if(x.extraBeat&&x.extra!=='yes')error('An extrauterine embryo must be documented for this cardiac finding.');
+  for(const side of sides)show('adnexa'+side[0],side+' adnexal',{no:side+' adnexa visualized without a gross mass.',yes:side+' adnexal mass visualized.'},['yes']);
+  show('cavity','Uterine cavity',{no:'No gross intracavitary lesion visualized.',yes:'Heterogeneous intracavitary material visualized.'},['yes']);
+  show('placenta','Placental location',{low:'Placenta appears low-lying or overlies the internal os.',lim:''},['low']);
+  if(late)limit('This limited scan does not exclude placental abruption or placenta previa.');
+  else if(!early)limit('The cause of bleeding cannot be established by this limited scan alone.');
+ }
+ if(mode==='para'){
+  const invasive=['done','dry','stopped'].includes(x.outcome);
+  if(!x.method)error('Choose the technique actually used.');
+  if(!x.fluid)error('Record the ascites assessment.');
+  if(!x.access&&x.fluid!=='no')error('Record the access window or select Indeterminate.');
+  if(x.method&&x.method!=='assessment'&&!x.outcome)error('Record the procedure outcome.');
+  if(x.method==='assessment'&&invasive||x.method==='real'&&x.outcome==='none')error('Reconcile the technique and procedure outcome.');
+  if(x.method)add({assessment:'Ultrasound assessment only. No paracentesis performed.',static:'Static ultrasound site localization without real-time needle guidance.',real:'Real-time ultrasound guidance with needle-tip visualization.'}[x.method]);
+  show('fluid','Ascites',{no:'No ascites visualized in the regions examined.',small:'Small-volume ascites visualized.',mod:'Moderate ascites visualized.',large:'Large-volume ascites visualized.'});
+  if(x.site)add('Evaluated site: '+({llq:'left lower quadrant',rlq:'right lower quadrant',other:'other site as described below'})[x.site]+'.');
+  if(x.site==='other'&&!filled(x.comment))error('Describe the site in Physician interpretation.');
+  const conflict=['no','lim'].includes(x.fluid)||['vessel','lim'].includes(x.doppler)||['blocked','lim'].includes(x.planes);
+  if(x.access==='yes'&&(!x.site||conflict||!x.fluid)){
+   error('A suitable window requires a specified site and visible fluid without conflicting vessel or clearance findings.');
+  }else if(x.access==='yes'){
+   observe('A suitable access window was identified at the evaluated site.');
+   line('Ascitic fluid pocket identified for access at the assessed site.');
+  }else if(x.access==='no'||x.fluid==='no')line('No suitable access window identified.');
+  else if(x.access==='lim')line('Suitability for access is indeterminate.');
+  if(x.doppler==='vessel')main('A vessel is present along the proposed trajectory.');
+  if(x.planes==='blocked')main('Clearance from adjacent structures could not be confirmed.');
+  for(const [k,map] of Object.entries({
+   planes:{clear:'Multiplanar assessment shows a trajectory clear of bowel and solid organs.',blocked:'Bowel or solid organ clearance is unconfirmed.',lim:'Multiplanar assessment is indeterminate.',na:'Multiplanar assessment not performed.'},
+   doppler:{clear:'No abdominal wall vessel seen along the proposed trajectory on color Doppler.',vessel:'Color Doppler shows a vessel along the proposed trajectory.',lim:'Color Doppler assessment is indeterminate.',na:'Color Doppler not performed.'},
+   position:{supine:'Patient supine.',left:'Left lateral decubitus position.',right:'Right lateral decubitus position.',semi:'Patient semi-recumbent.'},
+   maintained:{same:'Position maintained after marking.',rescan:'Position changed and the site was rescanned.',changed:'Position changed without repeat scanning.',unknown:'Position after marking unconfirmed.'},
+   outcome:{none:'No paracentesis performed.',done:'Fluid aspirated.',dry:'Paracentesis attempted without fluid return.',stopped:'Procedure stopped before completion.'},
+   appearance:{clear:'Clear straw-colored fluid.',cloudy:'Cloudy fluid.',bloody:'Bloody fluid.',milky:'Milky fluid.'},
+   sterile:{basic:'Skin antisepsis and sterile technique used.',cover:'Sterile technique with sterile probe cover and gel used.'},
+   consent:{yes:'Informed consent obtained.',exception:'Emergency consent exception documented separately.'},
+   specimens:{yes:'Fluid sent for laboratory analysis.',no:'No specimen sent.'},
+   complication:{no:'No immediate complication observed.',yes:'An immediate complication occurred.'}
+  }))if(x[k])add(map[x[k]]);
+  if(x.outcome==='stopped')main('Procedure stopped before completion.');
+  if(x.outcome==='dry')main('No fluid aspirated.');
+  if(x.complication==='yes'){
+   main('Immediate complication reported.');
+   if(!filled(x.comment))error('Describe the complication in Physician interpretation.');
+  }
+  if(invasive){
+   if(!x.site||x.access!=='yes'||x.doppler!=='clear'||x.planes!=='clear')note('Recheck site, vessel and organ clearance. Document any limitations as observed.');
+   if(x.method==='static'&&!['same','rescan'].includes(x.maintained))note('Review positioning after site marking.');
+   if(!x.complication||!x.consent||!x.sterile||x.method==='real'&&x.sterile!=='cover')note('Confirm consent, sterile precautions and complications in the procedure record.');
+   if(x.outcome==='done'&&!x.volume)note('Record the volume here or in the procedure note.');
+   if(x.fluid==='no'&&(x.outcome==='done'||x.volume||x.appearance||x.specimens==='yes'))error('Review the absent ascites and documented fluid return.');
+  }
+  if(x.access==='yes'&&(!x.planes||!x.doppler||x.planes==='na'||x.doppler==='na'))note('Confirm the intended route with multiplanar and Doppler assessment.');
+  if(x.appearance&&!['done','stopped'].includes(x.outcome))error('Fluid appearance requires an aspiration or stopped procedure.');
+ }
+ for(const [k,[label,unit]] of Object.entries(numeric)){
+  if(!filled(x[k]))continue;
+  if(!validFor(k,x))error('Check the finding linked to '+label.toLowerCase()+'.');
+  else if(!/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(x[k])||!(Number(x[k])>0)||k==='rate'&&!Number.isInteger(Number(x[k])))error('Enter a positive '+(k==='rate'?'whole number':'number')+' for '+label.toLowerCase()+'.');
+  else add(label+': '+x[k]+' '+unit+'.');
+ }
+ if(!count)error('Record a finding or an indeterminate view.');
+ if(x.quality==='n'&&definite)error('Definite findings conflict with a nondiagnostic examination.');
+ if(x.quality==='n'&&!definite){primary.length=0;summary.length=0;limits.length=0;line('Nondiagnostic examination. No diagnostic exclusion can be made.')}
+ else if(!primary.length&&!summary.length&&count){
+  const descriptive=findings.filter(t=>!t.startsWith('Early pregnancy')&&!t.startsWith('Pregnancy status')&&!t.startsWith('Pregnancy test')&&!t.startsWith('Second-')&&!t.includes('two planes')&&!t.includes('long and short')&&!t.includes('not assessed')&&!t.match(/: [\d.]+ (?:mm|cm|mL|bpm)\.$/));
+  line(nondx.length?nondx.join(' '):descriptive[0]||findings[0]);
+ }
+ if(detail)limit('This focused examination applies only to the structures and sites documented.');
+ const unique=a=>[...new Set(a)];
+ const impression=unique(primary.concat(summary)).join(' ');
+ let report=heading+'\n'+qualityLine+'\n\nFINDINGS\n'+findings.join('\n')+'\n\nIMPRESSION\n'+impression;
+ if(filled(x.comment))report+='\nPhysician interpretation: '+x.comment.trim();
+ if(limits.length)report+='\nLimitations: '+unique(limits).join(' ');
+ if(detail&&mode==='trauma'&&x.legacy&&Object.entries(presets.original).every(([k,v])=>x[k]===v)&&Object.keys(x).every(k=>k in presets.original||k==='legacy'||!filled(x[k])))report=original;
+ return {errors:unique(errors),alerts:unique(alerts),report,heading,qualityLine,count};
+}
+
+const $=id=>document.getElementById(id);
+const icons={
+ upper:'M3 16V9q0-5 6-5l11 2q2 1 0 4l-7 4-7 5q-3 2-3-3ZM12 5l-1 9M14 14q5-2 5 2c0 5-6 6-5 1l1-3M16 14l-1-4',
+ flank:'M5 4C2 5 1 11 3 15c2 4 6 2 6-1l-1-3c4-2 3-9-3-7Zm14 0c3 1 4 7 2 11-2 4-6 2-6-1l1-3c-4-2-3-9 3-7ZM8 11c4 1 2 6 3 10m5-10c-4 1-2 6-3 10',
+ lower:'M4 20V8c0-4 4-5 6-3h5c4-2 6 1 6 4v7q0 3-3 3h-4v3M4 18q-2-2-1-4M7 8h9q2 0 2 2t-2 2H9q-2 0-2 2t2 2h5M4 10h3M12 5v3',
+ trauma:'M12 2v7M12 8l-4 4m4-4 4 4M8 5C5 6 2 13 2 19q0 3 4 1l4-2V8Q10 4 8 5Zm8 0c3 1 6 8 6 14q0 3-4 1l-4-2V8q0-4 2-3Z',
+ ob:'M7 7Q12 3 17 7q-1 6-4 8v5h-2v-5Q8 13 7 7ZM7 7 4 5Q1 4 2 9m15-2 3-2q3-1 2 4M6 11a2 2 0 1 1-4 0 2 2 0 1 1 4 0Zm16 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z',
+ para:'M12 2Q9 7 6 11a7 7 0 1 0 12 0Q15 7 12 2ZM8 14q0 4 4 4M16 7l5-5m-2 0 3 3',
+ lock:'M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 4v3',
+ book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
+ plus:'M12 5v14M5 12h14',undo:'M8 4 3 9l5 5M3 9h11a6 6 0 0 1 0 12h-3',clear:'M3 6h18M6 6l1 15h10l1-15M9 6V3h6v3m-5 4v7m4-7v7',
+ file:'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6',copy:'M9 9h12v12H9zM15 5V3H3v12h2',
+ x:'M5 5l14 14M5 19 19 5',zap:'M14 2 4 14h7l-1 8 10-12h-7Z'
+};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>';
+document.querySelectorAll('[data-icon]').forEach(i=>i.innerHTML=icon(i.dataset.icon));
+document.querySelectorAll('#help a').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+const esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let active='upper',data={},historyByTab={},opened={},detailed=false,generation=0,timer;
+function init(){
+ active='upper';detailed=false;
+ for(const k of modes){data[k]={};historyByTab[k]=[];opened[k]=new Set()}
+}
+const cur=()=>data[active],changed=k=>Object.values(data[k]).some(filled);
+const yn='no:Absent|yes:Present|lim:Limited';
+const fluidOpts='no:None|yes:Present|lim:Limited';
+const full='full:Long + short axes|part:Partial|lim:Unreadable';
+function choices(k,label,opts,wrap=false,only=false){
+ const buttons=opts.split('|').map(option=>{
+  const [val,txt]=option.split(':');
+  const unsure=['lim','unseen','partial','part','unknown','na','l','n','sac'].includes(val);
+  const abn=['yes','low','moderate','mild','severe','susp','neck','vessel','blocked','silent','fsilent','stopped','dry'].includes(val);
+  const negative=['slidingL','slidingR','access'].includes(k);
+  const tone=unsure?'unc':(negative?val==='no':abn&&!['consent','specimens'].includes(k))?'abn':'';
+  return '<button class="choice '+tone+'" data-k="'+k+'" data-v="'+val+'" aria-pressed="'+(cur()[k]===val)+'">'+txt+'</button>';
+ }).join('');
+ const group='<div class="btnset" role="group" aria-label="'+label+'">'+buttons+'</div>';
+ return only?group:'<div class="row'+(wrap?' wrap':'')+'"><span class="label">'+label+'</span>'+group+'</div>';
+}
+const head=t=>'<div class="bar"><h3 class="kicker">'+t+'</h3></div>';
+const chunk=(s,cls='')=>'<div class="chunk '+cls+'">'+s+'</div>';
+const hint=t=>'<p class="hint">'+t+'</p>';
+const pairHead='<div class="pair head"><span></span><span>Right</span><span>Left</span></div>';
+const pair=(k,t,opts)=>'<div class="pair"><span class="label">'+t+'</span>'+sides.map(s=>choices(k+s[0],s+' '+t,opts,false,true)).join('')+'</div>';
+const preset=(k,t)=>'<button class="preset" data-p="'+k+'">'+icon('zap')+t+'</button>';
+function detail(id,title,content,keys=[],empty=''){
+ const count=keys.filter(k=>filled(cur()[k])).length;
+ return '<details data-id="'+id+'" '+(opened[active].has(id)?'open':'')+'><summary>'+title+'<small class="'+(count?'tag':'')+'">'+(count?count+' entered':empty)+'</small></summary>'+content+'</details>';
+}
+function num(k){
+ const [t,unit]=numeric[k];if(!validFor(k,cur())&&!filled(cur()[k]))return '';
+ return '<label class="row"><span class="label">'+t+'</span><span class="measure"><input type="text" inputmode="decimal" autocomplete="off" maxlength="9" data-input="'+k+'" value="'+esc(cur()[k])+'"><span>'+unit+'</span></span></label>';
+}
+const q=choices;
+function quality(){
+ let s=q('quality','Image quality','a:Adequate|l:Limited|n:Nondiagnostic');
+ if(['l','n'].includes(cur().quality))s+=q('reason','Main limitation','gas:Bowel gas|habitus:Body habitus|pain:Pain / motion|bladder:Underfilled bladder|dressing:Dressings|air:Subcutaneous air|other:Other',true);
+ return chunk(s,'quality');
+}
+function quick(){
+ const cfg={
+ upper:[preset('gb','GB normal')+preset('duct','GB + CBD normal'),'Adequate views in both axes, including the neck. No stones, thickening or adjacent fluid. + CBD adds a nondilated duct. Record Murphy sign separately.'],
+ flank:[preset('renal','No hydronephrosis bilaterally'),'Both kidneys adequately seen in long and short axes. No hydronephrosis.'],
+ trauma:[preset('fast','FAST negative')+preset('efast','eFAST negative'),'Adequate views. No fluid in the RUQ, LUQ, pelvis or pericardium. eFAST adds no pleural fluid and preserved anterior sliding on both sides.']
+ }[active];
+ return cfg?chunk('<div class="presetRow">'+cfg[0]+'</div>'+hint(cfg[1])):'';
+}
+function abdomenForm(){
+ const x=cur();
+ const biliary=q('stones','Gallstones','no:None|yes:Present|neck:Impaction suspected|lim:Limited')+
+ q('wall','Gallbladder wall','no:Not thickened|yes:Thickened|lim:Limited')+
+ q('pcf','Pericholecystic fluid',fluidOpts)+q('murphy','Sonographic Murphy sign','no:Negative|yes:Positive|lim:Unreliable')+
+ q('cbd','Common bile duct','no:Not dilated|yes:Dilated|lim:Limited');
+ const bExtra=q('gbView','Gallbladder views','full:Both axes + neck|part:Partial|lim:Unreadable')+q('sludge','Biliary sludge',yn)+num('wallMM')+num('cbdMM')+num('stoneMM');
+ const hydro='no:None|mild:Mild|moderate:Moderate|severe:Severe|lim:Limited';
+ const kidneys=q('right','Right kidney',hydro)+q('left','Left kidney',hydro);
+ const rExtra=q('rightView','Right kidney views',full)+q('leftView','Left kidney views',full)+sides.map(s=>q('stone'+s[0],s+' stone suspected','renal:Renal|upj:UPJ|uvj:UVJ|lim:Limited')).join('');
+ const bladder=q('bladder','Bladder','normal:Not distended|full:Distended|empty:Underfilled|lim:Limited');
+ const bowel=q('app','Appendix','normal:Fully seen, compressible|susp:Suspicious|unseen:Not seen|partial:Partial|lim:Limited',true)+(x.app==='susp'?hint('A noncompressible blind-ending tubular structure was seen.'):'')+
+ q('bowel','Small bowel','no:Not dilated|yes:Dilated|lim:Limited');
+ const lExtra=num('appMM')+num('bowelCM')+q('abscess','Periappendiceal collection',yn)+q('motility','Peristalsis','normal:Present|low:Reduced|tofro:To-and-fro|lim:Limited')+q('thick','Bowel wall thickening',yn)+q('hernia','Hernia suspected','right:Right|left:Left|both:Bilateral|lim:Limited');
+ const bKeys=['gbView','sludge','wallMM','cbdMM','stoneMM'],rKeys=['rightView','leftView','stoneR','stoneL'],lKeys=['appMM','bowelCM','abscess','motility','thick','hernia'];
+ const pelvis=q('pelvis','Pelvic free fluid',fluidOpts);
+ let s='';
+ if(active==='upper')s=chunk(biliary)+detail('biliary','Gallbladder views, sludge & measurements',bExtra,bKeys);
+ if(active==='flank')s=chunk(head('Hydronephrosis')+kidneys)+detail('urinary','Bladder, stones & kidney views',bladder+rExtra,['bladder',...rKeys]);
+ if(active==='lower')s=chunk(bowel+pelvis+bladder)+detail('intestinal','Bowel details & measurements',lExtra,lKeys);
+ const fluid=q('ruq','RUQ free fluid',fluidOpts)+q('luq','LUQ free fluid',fluidOpts)+(active==='lower'?'':pelvis);
+ const aorta=q('aorta','Abdominal aorta','full:Full, two planes|part:Partial|lim:Unreadable')+num('aortaCM')+(x.aorta==='full'?hint('Proximal, mid and distal segments through the bifurcation.'):'');
+ const more=aorta+fluid+(active!=='upper'?head('Biliary')+biliary+bExtra:'')+
+ (active!=='flank'?head('Hydronephrosis')+kidneys+rExtra+(active==='upper'?bladder:''):'')+
+ (active!=='lower'?head('Bowel')+bowel+lExtra:'');
+ const keys=['aorta','aortaCM','ruq','luq',...(active!=='lower'?['pelvis','app','bowel',...lKeys]:[]),...(active!=='upper'?['stones','wall','pcf','murphy','cbd',...bKeys]:['bladder']),...(active!=='flank'?['right','left',...rKeys]:[])];
+ return s+detail('more','Additional views',more,keys,'Aorta, free fluid & more');
+}
+function traumaForm(){
+ const w='no:None|yes:Present|lim:Limited|na:Not assessed';
+ const body=q('ruq','RUQ free fluid',w)+q('luq','LUQ free fluid',w)+q('pelvis','Pelvic free fluid',w)+q('peri','Pericardial effusion',w);
+ const chest=pairHead+pair('pleura','Pleural fluid','no:None|yes:Seen|lim:Limited')+pair('sliding','Lung sliding','yes:Seen|no:Absent|lim:Limited');
+ const extra=q('cardiac','Cardiac view','sub:Subxiphoid|para:Parasternal|both:Both|lim:Unreadable')+pairHead+
+ pair('point','Lung point','yes:Seen|no:Not seen|lim:Limited')+pair('pulse','Lung pulse',yn)+pair('bline','B-lines',yn);
+ return chunk(body)+chunk(chest)+detail('chest','Cardiac view & additional lung signs',extra,['cardiac','pointR','pointL','pulseR','pulseL','blineR','blineL'])+
+ detail('original','Original detailed preset',hint('Confirm adequate eFAST including the hepatorenal, caudal liver, splenorenal, perisplenic and both subphrenic views, two pelvic planes, a subxiphoid view and a negative bilateral lung point search.')+
+ preset('original','Normal · subxiphoid + both lung points sought'),[],'v1.3');
+}
+function obForm(){
+ const x=cur(),early=x.context==='early',late=x.context==='late';
+ let s=q('context','Pregnancy context','early:Early / test positive|late:2nd or 3rd trimester|negative:Test negative|unknown:Unknown',true);
+ if(!x.context)return chunk(s+hint('Transabdominal views only. Select a context to show relevant findings.'));
+ if(early)s+=q('pregView','Pregnancy findings','beat:IUP with cardiac activity|yolk:IUP with yolk sac|embryo:IUP with embryo|silent:IUP, no cardiac activity seen|sac:Sac-like structure only|none:No definite IUP|lim:Limited',true)+hint('IUP requires a normally located intrauterine sac with a yolk sac or embryo. Cardiac activity refers to a visualized embryo.');
+ if(late)s+=q('pregView','Intrauterine fetus','fbeat:Cardiac activity seen|fsilent:No cardiac activity seen|fetus:Fetus visualized|lim:Limited',true)+q('placenta','Placenta vs. internal os','low:Low / over os|lim:Indeterminate');
+ const cavity=q('cavity','Uterine cavity','no:No gross lesion|yes:Heterogeneous material|lim:Limited')+num('endoMM');
+ if(!early&&!late)s+=cavity;
+ s+=q('pelvis','Pelvic free fluid',fluidOpts);
+ const adnexa=sides.map(side=>q('adnexa'+side[0],side+' adnexa','no:No mass seen|yes:Mass|lim:Not well seen')).join('');
+ let ext=q('uterus','Uterus','full:Two planes|part:Partial|lim:Unreadable')+num('rate')+num('crl')+num('msd');
+ if(!late)ext+=q('extra','Extrauterine sac with yolk sac or embryo','yes:Present|no:Not seen|lim:Limited')+(x.extra==='yes'?q('extraBeat','Extrauterine embryo cardiac activity','yes:Seen|no:Not seen|lim:Limited'):'');
+ if(early||late)ext+=cavity;
+ return chunk(s)+detail('adnexa','Adnexa & extrauterine findings',adnexa+ext,['uterus','adnexaR','adnexaL','extra','extraBeat','rate','crl','msd',...(early||late?['cavity','endoMM']:[])],'Views & measurements')+
+ detail('ff','Upper abdominal free fluid',q('ruq','RUQ',fluidOpts)+q('luq','LUQ',fluidOpts),['ruq','luq']);
+}
+
+function paraForm(){
+ const x=cur(),procedure=x.method&&x.method!=='assessment',performed=x.outcome&&x.outcome!=='none';
+ let s=q('method','Ultrasound technique','assessment:Assessment only|static:Static marking|real:Real-time guidance',true);
+ if(!x.method)return chunk(s+hint('Use assessment only if no marking or puncture was performed.'));
+ s+=q('fluid','Ascites','no:None|small:Small|mod:Moderate|large:Large|lim:Limited');
+ if(x.fluid!=='no'||x.access)s+=q('access','Access window','yes:Suitable|no:Unsuitable|lim:Indeterminate');
+ s+=q('site','Evaluated site','llq:LLQ|rlq:RLQ|other:Other');
+ const route=q('planes','Multiplanar clearance','clear:Clear|blocked:Unconfirmed|lim:Limited|na:Not done')+q('doppler','Color Doppler','clear:No vessel|vessel:Vessel in path|lim:Limited|na:Not done');
+ if(procedure||x.access==='yes')s+=route;
+ if(procedure){
+  s+=q('outcome','Procedure outcome',(x.method==='static'?'none:Not performed|':'')+'done:Fluid obtained|dry:Dry tap|stopped:Stopped');
+  if(performed){
+   s+=num('volume');
+   if(x.outcome!=='dry')s+=q('appearance','Appearance','clear:Clear, straw|cloudy:Cloudy|bloody:Bloody|milky:Milky');
+   s+=q('complication','Immediate complication','no:None observed|yes:Present');
+  }
+ }
+ const extra=q('position','Patient position','supine:Supine|left:Left lateral|right:Right lateral|semi:Semi-recumbent')+
+ (x.method==='static'&&performed?q('maintained','After marking','same:Unchanged|rescan:Moved, rescanned|changed:Moved, no rescan|unknown:Unknown',true):'')+
+ num('thickness')+num('depth')+num('pocket');
+ const accessKeys=['position','maintained','thickness','depth','pocket'];
+ let form=chunk(s);
+ if(!procedure&&x.access!=='yes')form+=detail('route','Path & Doppler',route,['planes','doppler']);
+ form+=detail('position','Position & measurements',extra,accessKeys);
+ if(performed)form+=detail('proc','Procedure details',q('consent','Consent','yes:Obtained|exception:Emergency exception')+
+ q('sterile','Sterile technique','basic:Skin prep + sterile technique|cover:Includes sterile cover + gel',true)+
+ (x.outcome!=='dry'?q('specimens','Specimens sent','yes:Yes|no:No'):''),
+ ['consent','sterile','specimens']);
+ return form;
+}
+function message(t){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,3500)}
+function tabs(){
+ $('tabs').innerHTML=modes.map(k=>'<button data-tab="'+k+'" aria-pressed="'+(k===active)+'" class="tab'+(changed(k)?' has':'')+'">'+icon(k)+'<span>'+templates[k][0]+'<small>'+templates[k][1]+'</small></span></button>').join('');
+}
+function render(){
+ const x=cur();
+ tabs();$('title').textContent=templates[active][2];
+ $('form').innerHTML=quality()+quick()+(abdomen.includes(active)?abdomenForm():active==='trauma'?traumaForm():active==='ob'?obForm():paraForm())+
+ detail('comment','Physician interpretation','<textarea data-input="comment" aria-label="Physician interpretation" autocomplete="off" spellcheck="false" placeholder="Add interpretation or limitations in English. Omit patient identifiers.">'+esc(x.comment)+'</textarea>',['comment'],'Optional');
+ for(const el of $('form').querySelectorAll('details'))el.ontoggle=()=>{if(el.isConnected)opened[active][el.open?'add':'delete'](el.dataset.id)};
+ $('brief').setAttribute('aria-pressed',!detailed);$('long').setAttribute('aria-pressed',detailed);update();
+}
+function update(typing=false){
+ 
+ generation++;
+ const x=cur(),r=build(active,x,detailed),ready=!r.errors.length;
+ $('review').checked=false;$('review').disabled=!ready;$('copy').disabled=true;$('copyLabel').textContent='Copy report';
+ $('undo').disabled=!historyByTab[active].length;$('clear').disabled=!changed(active);
+ const p=$('paper');p.className=r.count?'':'empty';
+ const text=r.count?r.report:[r.heading,r.qualityLine,'','FINDINGS','Select the views and findings you assessed.','','IMPRESSION','Your interpretation will appear here.'].join('\n');
+ const content=esc(text).split('\n').map((t,i)=>{
+  if(!i)return '<span class="heading">'+t+'</span>';
+  if(t==='FINDINGS'||t==='IMPRESSION')return '<span class="rubric">'+t+'</span>';
+  if(!r.count&&(i===4||i===7))return '<span class="ghost">'+t+'</span>';
+  return t;
+ }).join('\n');
+ p.innerHTML=(ready?'':'<span class="draft">DRAFT · INCOMPLETE</span>\n')+content;
+ if(!typing)p.scrollTop=0;
+ const status=$('status');
+ status.className=ready?(r.alerts.length?'warn':'good'):changed(active)?'warn':'';
+ status.textContent=!ready?(!changed(active)?'Choose a finding or a relevant preset to begin.':r.errors.slice(0,2).join(' ')):r.alerts.length?r.alerts.join(' '):'Ready for review. Only recorded findings are included.';
+ if(typing){$('tabs').querySelector('[aria-pressed="true"]').classList.toggle('has',changed(active))}
+}
+function save(){
+ $('toast').hidden=true;const h=historyByTab[active];h.push({entry:{...cur()},detailed,open:[...opened[active]]});if(h.length>80)h.shift();
+}
+function setChoice(k,v){
+ const x=cur(),old=x[k];v=old===v?'':v;
+ save();delete x.legacy;
+ let removed=false;
+ function drop(keys){for(const key of keys){if(filled(x[key]))removed=true;delete x[key]}}
+ if(v)x[k]=v;else delete x[k];
+ if(k==='quality'&&(!v||v==='a'))drop(['reason']);
+ if(k==='context'&&old)drop(['pregView','rate','crl','msd','extra','extraBeat','placenta']);
+ if(k==='extra'&&v!=='yes')drop(['extraBeat']);
+ if(k==='method'&&old)drop(['outcome','maintained','volume','complication','consent','sterile','appearance','specimens']);
+ if(k==='site'&&old)drop(['planes','doppler','access','depth','pocket','thickness','maintained']);
+ if(k==='outcome'){
+  if(!v||v==='none')drop(['maintained','complication','sterile','consent']);
+  if(!v||v==='none'||v==='dry')drop(['appearance','specimens','volume']);
+ }
+ if(k==='pregView'&&old)drop(['crl','rate','msd']);
+ for(const key in numeric)if(x[key]&&!validFor(key,x))drop([key]);
+ if(k==='reason'&&v==='other'||k==='site'&&v==='other'||k==='complication'&&v==='yes')opened[active].add('comment');
+ if(k.startsWith('sliding')&&v==='no')opened[active].add('chest');
+ if(['app','bowel'].includes(k)&&['susp','yes'].includes(v))opened[active].add('intestinal');
+ if(['wall','stones','cbd'].includes(k)&&['yes','neck'].includes(v))opened[active].add('biliary');
+ if(removed)message('Related entries cleared. Use Undo to restore them.');
+}
+$('form').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const {k,v,p}=b.dataset;
+ if(p){
+  if(conflicting(p,cur())){message('Preset blocked. Review conflicting findings or image quality first.');return}
+  save();Object.assign(cur(),presets[p]);delete cur().legacy;
+  if(p==='original'){cur().legacy=true;detailed=true}
+  message('Preset applied. Verify every included finding.');
+ }else if(k)setChoice(k,v);else return;
+ render();
+ const el=Array.from($('form').querySelectorAll('button')).find(t=>p?t.dataset.p===p:t.dataset.k===k&&t.dataset.v===v);
+ if(el)el.focus({preventScroll:true});
+};
+$('form').addEventListener('input',e=>{
+ const el=e.target,k=el.dataset.input;if(!k)return;
+ if(!el.dataset.editing){save();el.dataset.editing='1'}
+ if(el.value)cur()[k]=el.value;else delete cur()[k];
+ const badge=el.closest('details')?.querySelector('summary small');
+ if(badge&&k==='comment'){badge.textContent=filled(el.value)?'1 entered':'Optional';badge.classList.toggle('tag',filled(el.value))}
+ update(true);
+});
+$('form').addEventListener('focusout',e=>{if(e.target.dataset.input)delete e.target.dataset.editing});
+$('tabs').onclick=e=>{
+ const button=e.target.closest('button');if(!button||button.dataset.tab===active)return;
+ active=button.dataset.tab;$('toast').hidden=true;render();$('tabs').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+};
+$('undo').onclick=()=>{
+ const last=historyByTab[active].pop();if(!last)return;
+ data[active]=last.entry;opened[active]=new Set(last.open);detailed=last.detailed;render();message('Last edit undone.');
+};
+$('clear').onclick=()=>{save();data[active]={};opened[active].clear();render();message('This note cleared. Undo is available.')};
+$('new').onclick=()=>{if(modes.some(changed))$('confirm').showModal();else{init();render();message('Ready for a new patient.')}};
+$('cancel').onclick=()=>$('confirm').close();
+$('reset').onclick=()=>{$('confirm').close();init();render();window.scrollTo(0,0);message('All notes and undo history cleared.')};
+$('guide').onclick=()=>{$('help').showModal();$('help').scrollTop=0};
+$('refs').onclick=()=>{$('help').showModal();$('help').scrollTop=$('references').offsetTop-70};
+$('closeHelp').onclick=()=>$('help').close();
+$('brief').onclick=()=>{if(detailed){detailed=false;render()}};
+$('long').onclick=()=>{if(!detailed){detailed=true;render()}};
+$('review').onchange=()=>{$('copy').disabled=!$('review').checked||build(active,cur(),detailed).errors.length>0;$('copyLabel').textContent='Copy report'};
+async function copyReport(){
+ const r=build(active,cur(),detailed);if(r.errors.length||!$('review').checked||$('copy').disabled)return;
+ const g=generation;
+ try{
+  await navigator.clipboard.writeText(r.report);
+  if(g!==generation){message('Note changed during copy. Check the clipboard before pasting.');return}
+  $('copyLabel').textContent='Copied';message('Report copied. Verify the patient before pasting.');
+ }catch{
+  if(g!==generation)return;
+  const range=document.createRange();range.selectNodeContents($('paper'));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+  message('Report selected. Press Ctrl+C or Command+C to copy.');
+ }
+}
+$('copy').onclick=copyReport;
+if(/Mac|iPhone|iPad/.test(navigator.platform))$('keys').textContent='⌘ ↵';
+document.addEventListener('keydown',e=>{
+ if(!document.querySelector('dialog[open]')&&(e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();copyReport()}
+});
+window.addEventListener('pageshow',e=>{if(e.persisted){init();render();document.querySelectorAll('dialog[open]').forEach(d=>d.close())}});
+init();render();
+
+</script>
+</body></html>
